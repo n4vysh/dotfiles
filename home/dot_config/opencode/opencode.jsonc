@@ -599,6 +599,7 @@
     { "action": "shell", "resource": "mise current *", "effect": "allow" },
     { "action": "shell", "resource": "mise search *", "effect": "allow" },
     { "action": "shell", "resource": "pgrep *", "effect": "allow" },
+    { "action": "shell", "resource": "ps -eo pid,ppid,args", "effect": "allow" },
     { "action": "read", "resource": "~/.config/opencode/service.json", "effect": "deny" },
     { "action": "read", "resource": "~/.local/state/opencode/service.json", "effect": "deny" }
   ],
