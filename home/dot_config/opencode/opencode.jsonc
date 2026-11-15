@@ -175,6 +175,8 @@
     { "action": "shell", "resource": "rtk grep *", "effect": "allow" },
     { "action": "shell", "resource": "RTK_DISABLED=1 grep *", "effect": "allow" },
     { "action": "shell", "resource": "rg *", "effect": "allow" },
+    { "action": "shell", "resource": "rtk rg *", "effect": "allow" },
+    { "action": "shell", "resource": "RTK_DISABLED=1 rg *", "effect": "allow" },
     { "action": "shell", "resource": "find *", "effect": "allow" },
     { "action": "shell", "resource": "find *-exec*", "effect": "ask" },
     { "action": "shell", "resource": "find *-delete*", "effect": "ask" },
