@@ -574,6 +574,9 @@
     { "action": "shell", "resource": "systemctl --user is-enabled *", "effect": "allow" },
     { "action": "shell", "resource": "systemctl is-failed *", "effect": "allow" },
     { "action": "shell", "resource": "systemctl --user is-failed *", "effect": "allow" },
+    // test
+    { "action": "shell", "resource": "test *", "effect": "allow" },
+    { "action": "shell", "resource": "[ *", "effect": "allow" },
     // Output measurement
     { "action": "shell", "resource": "jq *", "effect": "allow" },
     { "action": "shell", "resource": "yq *", "effect": "allow" },
