@@ -589,6 +589,7 @@
     { "action": "shell", "resource": "sort *", "effect": "allow" },
     { "action": "shell", "resource": "uniq", "effect": "allow" },
     { "action": "shell", "resource": "date *", "effect": "allow" },
+    { "action": "shell", "resource": "command *", "effect": "deny" },
     { "action": "shell", "resource": "command -v *", "effect": "allow" },
     { "action": "shell", "resource": "which *", "effect": "allow" },
     { "action": "shell", "resource": "mise which *", "effect": "allow" },
