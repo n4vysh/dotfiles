@@ -578,6 +578,8 @@
     { "action": "shell", "resource": "test *", "effect": "allow" },
     { "action": "shell", "resource": "[ *", "effect": "allow" },
     // Output measurement
+    { "action": "shell", "resource": "echo *", "effect": "allow" },
+    { "action": "shell", "resource": "printf *", "effect": "allow" },
     { "action": "shell", "resource": "jq *", "effect": "allow" },
     { "action": "shell", "resource": "yq *", "effect": "allow" },
     { "action": "shell", "resource": "file *", "effect": "allow" },
