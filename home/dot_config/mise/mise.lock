@@ -758,14 +758,14 @@ checksum = "sha256:eb6728e77c576a35162c122c45ccadf224d89ff00abc8dae46cc2897c6002
 url = "https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.gz"
 
 [[tools.nono]]
-version = "0.80.0"
+version = "0.81.0"
 backend = "github:nolabs-ai/nono"
-specifiers = ["0.80.0"]
+specifiers = ["0.81.0"]
 
 [tools.nono."platforms.linux-x64"]
-checksum = "sha256:6da665b61999570c10dffc7da78828fe1fb7f3cac53319e505cebecaef17037f"
-url = "https://github.com/nolabs-ai/nono/releases/download/v0.80.0/nono-v0.80.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/636393746"
+checksum = "sha256:7ecc33ff9c349bdfa84b4496e7a7555f67bcc33f1e125c7df9efb653c6c4e569"
+url = "https://github.com/nolabs-ai/nono/releases/download/v0.81.0/nono-v0.81.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/689330155"
 provenance = "github-attestations"
 
 [[tools."npm:@antfu/ni"]]
