@@ -10,8 +10,8 @@ compatibility: opencode
 ## Command Output
 
 - Shell command output may be replaced by `rtk`:
-    - The OpenCode plugin automatically runs `rtk rewrite <command>` for
-      every Bash or Shell command.
+    - The OpenCode plugin automatically runs rtk for every Bash or Shell command.
+        - `rtk hook opencode [--agent <name>] <command>`
     - The plugin is `~/.config/opencode/plugins/rtk.ts`.
     - It replaces the command only when the rewrite result is non-empty and
       differs from the original command.

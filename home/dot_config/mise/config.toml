@@ -159,7 +159,7 @@ nono pull nolabs-ai/codex@0.2.3
 nono profile schema \
   --output "$XDG_DATA_HOME/chezmoi/home/dot_config/nono/nono-profile.schema.json"
 ''' }
-rtk = { version = "0.43.0", postinstall = '''
+rtk = { version = "1.2.0", postinstall = '''
 rtk init -g --opencode
 ''' }
 herdr = { version = "0.9.1", postinstall = '''
