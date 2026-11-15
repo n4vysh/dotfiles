@@ -102,6 +102,8 @@
     { "action": "shell", "resource": "pnpm dlx *", "effect": "deny" },
     { "action": "shell", "resource": "rtk pnpm dlx *", "effect": "deny" },
     { "action": "shell", "resource": "uvx *", "effect": "deny" },
+    { "action": "shell", "resource": "* help", "effect": "allow" },
+    { "action": "shell", "resource": "* version", "effect": "allow" },
     { "action": "shell", "resource": "* --help", "effect": "allow" },
     { "action": "shell", "resource": "* --version", "effect": "allow" },
     { "action": "shell", "resource": "set -e", "effect": "allow" },
