@@ -44,7 +44,10 @@
   "default_agent": "plan",
   "update": "disable",
   "share": "disabled",
-  "plugins": ["@devtheops/opencode-plugin-otel@2.0.1"],
+  "plugins": [
+    "@devtheops/opencode-plugin-otel@2.0.1",
+    { "package": "./plugins/auto-review", "options": { "model": { "providerID": "openai", "id": "gpt-6-luna" } } }
+  ],
   "agents": {
     // Built-in primary agents
     "title": {

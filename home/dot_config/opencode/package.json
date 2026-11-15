@@ -4,6 +4,9 @@
     "@opencode/plugin": "2.1.2"
   },
   "devDependencies": {
-    "@types/node": "24"
+    "@opentui/core": "0.6.6",
+    "@opentui/solid": "0.6.6",
+    "@types/node": "24",
+    "solid-js": "1.9.12"
   }
 }

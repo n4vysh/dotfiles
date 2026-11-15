@@ -1,11 +1,16 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
+    "target": "ES2024",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
     "module": "ESNext",
-    "moduleResolution": "bundler",
-    "typeRoots": ["./node_modules/@types"],
-    "noEmit": true,
-    "skipLibCheck": true
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "jsxImportSource": "@opentui/solid",
+    "allowImportingTsExtensions": true,
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true
   },
-  "include": ["plugins/**/*.ts"]
+  "include": ["plugins/**/*.ts", "plugins/**/*.tsx"]
 }
