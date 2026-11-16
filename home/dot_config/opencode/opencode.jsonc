@@ -18,6 +18,11 @@
             "textVerbosity": "low" // keep routine responses concise
           }
         },
+        "gpt-6.1-terra-fast": {
+          "settings": {
+            "textVerbosity": "low" // keep routine responses concise
+          }
+        },
         "gpt-6-luna-fast": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
@@ -29,6 +34,11 @@
           }
         },
         "gpt-6.1-sol": {
+          "settings": {
+            "textVerbosity": "low" // keep routine responses concise
+          }
+        },
+        "gpt-6.1-terra": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
           }
@@ -53,19 +63,11 @@
   ],
   "agents": {
     // Built-in primary agents
-    "title": {
-      "model": "openai/gpt-6-luna" // cost-efficient model
-    },
-    "compaction": {
-      "model": "openai/gpt-6.1-sol" // balanced model
-    },
+    "title": { "model": "openai/gpt-6-luna" },
+    "compaction": { "model": "openai/gpt-6.1-sol" },
     // Built-in subagents
-    "general": {
-      "model": "openai/gpt-6-luna" // cost-efficient model
-    },
-    "explore": {
-      "model": "openai/gpt-6-luna" // cost-efficient model
-    }
+    "general": { "model": "openai/gpt-6.1-terra" },
+    "explore": { "model": "openai/gpt-6.1-terra" }
   },
   "permissions": [
     // external_directory:
