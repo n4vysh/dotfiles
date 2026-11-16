@@ -18,5 +18,6 @@
     "session.child.next": "ctrl+alt+l",
     "session.child.previous": "ctrl+alt+h",
     "session.parent": "<leader>k"
-  }
+  },
+  "plugins": ["./herdr-opencode"]
 }
