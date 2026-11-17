@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "openai/gpt-6.1-sol",
+  "model": "openai/gpt-6.2-sol",
   "policies": [
     { "action": "provider.use", "resource": "*", "effect": "deny" },
     { "action": "provider.use", "resource": "openai", "effect": "allow" }
@@ -8,12 +8,12 @@
   "providers": {
     "openai": {
       "models": {
-        "gpt-6-astra-fast": {
+        "gpt-6.2-astra-fast": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
           }
         },
-        "gpt-6.1-sol-fast": {
+        "gpt-6.2-sol-fast": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
           }
@@ -28,12 +28,12 @@
             "textVerbosity": "low" // keep routine responses concise
           }
         },
-        "gpt-6-astra": {
+        "gpt-6.2-astra": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
           }
         },
-        "gpt-6.1-sol": {
+        "gpt-6.2-sol": {
           "settings": {
             "textVerbosity": "low" // keep routine responses concise
           }
@@ -64,7 +64,7 @@
   "agents": {
     // Built-in primary agents
     "title": { "model": "openai/gpt-6-luna" },
-    "compaction": { "model": "openai/gpt-6.1-sol" },
+    "compaction": { "model": "openai/gpt-6.2-sol" },
     // Built-in subagents
     "general": { "model": "openai/gpt-6.1-terra" },
     "explore": { "model": "openai/gpt-6.1-terra" }
