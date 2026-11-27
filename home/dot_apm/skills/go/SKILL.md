@@ -7,7 +7,7 @@ description: Use when running go, gofmt, or gofumpt commands.
 
 - Run Go commands in the current working directory by default.
 - For another package, set the Bash tool's `workdir`.
-- Do not use `go -C`.
+- Don't use `go -C`.
 - Preserve requested package patterns and test arguments.
 
 The local permission policy auto-approves these command families:

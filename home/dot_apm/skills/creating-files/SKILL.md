@@ -3,9 +3,13 @@ name: creating-files
 description: Use before tools or commands create files directly or indirectly.
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # Creating Files
 
-- Create a file only when it is necessary to complete the task.
+<!-- vale Google.Headings = YES -->
+
+- Create a file if the task requires one.
 - Prefer editing an existing file when it can serve the same purpose.
 - Apply the same restriction to Markdown and other documentation files.
-- Do not create a file only to communicate content that fits in a response.
+- Put content in the response if it fits there rather than creating a file for it.

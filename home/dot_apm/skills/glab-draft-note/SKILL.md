@@ -3,7 +3,11 @@ name: glab-draft-note
 description: Create draft notes on GitLab with glab
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # GitLab Draft Note
+
+<!-- vale Google.Headings = YES -->
 
 Use the Draft Notes API to create an unpublished comment
 

@@ -10,7 +10,7 @@ hl.monitor({
 })
 
 ---------------------
----- MY PROGRAMS ----
+---- Programs ----
 ---------------------
 
 local terminal = "ghostty"
@@ -863,7 +863,7 @@ hl.define_submap(submaps.display, function()
 end)
 
 --------------------------------
----- WINDOWS AND WORKSPACES ----
+---- Windows and workspaces ----
 --------------------------------
 
 -- NOTE: ignore maximize requests from apps

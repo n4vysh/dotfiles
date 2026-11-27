@@ -190,8 +190,8 @@ return {
 		},
 	},
 	{
-		-- NOTE: Use for multi line visual star motions
-		--       Native feature support only single line in visual mode
+		-- NOTE: use this for multiline star motions in visual mode
+		-- The native motion supports a single line in visual mode.
 		"haya14busa/vim-asterisk",
 		keys = {
 			{ "*", "<Plug>(asterisk-z*)", mode = { "n", "v" } },
@@ -532,7 +532,7 @@ return {
 			vim.opt.statusline = " "
 		end,
 		opts = function()
-			-- NOTE: count selected line only
+			-- NOTE: count lines within the selection.
 			--       builtin selectioncount component gives the wrong size
 			-- https://github.com/nvim-lualine/lualine.nvim/issues/1012
 			-- https://github.com/nvim-lualine/lualine.nvim/blob/86fe39534b7da729a1ac56c0466e76f2c663dc42/lua/lualine/components/selectioncount.lua

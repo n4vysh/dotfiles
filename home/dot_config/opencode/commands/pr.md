@@ -3,11 +3,11 @@ description: Create a GitHub pull request
 agent: build
 ---
 
-# Pull Request
+# Pull request
 
 Create a GitHub pull request for the current branch.
 
-## STEP 1: CHECK CONTEXT
+## Step 1: inspect repository context
 
 Inspect the current repository state:
 
@@ -19,9 +19,9 @@ git log --oneline --decorate -10
 git diff --stat
 ```
 
-If there are uncommitted changes, stop and ask whether to continue.
+Stop if you find uncommitted changes. Ask whether to continue.
 
-## STEP 2: FIND A REPOSITORY TEMPLATE
+## Step 2: find a repository template
 
 Look for a pull request template in common GitHub locations:
 
@@ -51,21 +51,21 @@ If no template exists, use this body template:
 ## Related Links
 ```
 
-## STEP 3: DRAFT TITLE AND BODY
+## Step 3: draft title and body
 
 Draft a concise pull request title from the current branch, commits, and diff.
 
 Fill the body with concrete details from the commits and diff.
-Do not leave placeholders such as TBD, TODO, or empty template sections.
-If a section does not apply, write `N/A`.
+Don't leave placeholders such as `TBD`, `TODO`, or empty template sections.
+If a section doesn't apply, write `N/A`.
 
 Use `$ARGUMENTS` as extra context if provided.
 
-## STEP 4: CREATE THE PULL REQUEST
+## Step 4: create the pull request
 
 Show the final title and body before creating the pull request.
 
-Then create it with GitHub CLI:
+Then create the pull request with `gh`:
 
 ```sh
 gh pr create --title "<title>" --body "<body>"

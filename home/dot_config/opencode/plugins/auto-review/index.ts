@@ -193,7 +193,7 @@ export default Plugin.define({
         );
       }
     })();
-    // Prompt admission also initializes sessions if the event stream is interrupted.
+    // Prompt admission also initializes sessions if the event stream stops.
     void events.catch((error) => {
       if (!controller.signal.aborted) {
         console.error("auto-review: session event stream failed", error);

@@ -25,9 +25,9 @@ tags:
 
 If rkhunter or arch-audit found some problem, show following.
 
-![waybar security check](assets/screenshots/waybar-security-check.png)
+![waybar security status](assets/screenshots/waybar-security-check.png)
 
-## nvim
+## Neovim
 
 - [tokyonight.nvim][tokyonight-link]
 - [bufferline.nvim][bufferline-link]
@@ -71,9 +71,9 @@ If rkhunter or arch-audit found some problem, show following.
 
 ![nvim dadbod ui](assets/screenshots/nvim-dadbod-ui.png)
 
-## yazi
+## Yazi
 
-![yazi](assets/screenshots/yazi.png)
+![Yazi](assets/screenshots/yazi.png)
 
 ## [lazygit](https://github.com/jesseduffield/lazygit)
 
@@ -88,7 +88,7 @@ If rkhunter or arch-audit found some problem, show following.
 
 ![btop](assets/screenshots/btop.png)
 
-## [msf](https://github.com/rapid7/metasploit-framework)
+## [Metasploit Framework](https://github.com/rapid7/metasploit-framework)
 
 ![msf](assets/screenshots/msf.png)
 

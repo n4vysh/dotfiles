@@ -66,6 +66,7 @@ zizmor = "1.29.0"
 
 # Documentation
 "pypi:zensical" = "0.0.57"
+vale = "3.28.1"
 
 # Security
 gitleaks = "8.30.1"
@@ -88,8 +89,8 @@ python = "3.13.17"
 uv = "0.13.5"
 
 [tasks.bootstrap]
-description = "Install git hooks with lefthook"
-run = "lefthook install"
+description = "Install git hooks and sync Vale packages"
+run = ["lefthook install", "vale sync"]
 
 [tasks.test]
 description = "Run all repository checks"

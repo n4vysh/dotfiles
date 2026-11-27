@@ -2,7 +2,7 @@ import { Plugin } from "@opencode/plugin";
 
 const rewrites = [
   {
-    // NOTE: use pinned local binary instead of `npx ctx7@latest` in find-docs skill
+    // NOTE: use the pinned local binary instead of `npx ctx7@latest` in the find-docs skill
     // https://github.com/upstash/context7/blob/ctx7%400.5.9/skills/find-docs/SKILL.md
     pattern: /^(\s*)npx\s+ctx7(?:@[a-zA-Z0-9._+-]+)?(?=\s|$)/,
     replacement: "$1ctx7",

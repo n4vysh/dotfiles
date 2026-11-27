@@ -3,13 +3,17 @@ name: skill-creator
 description: Create effective skills. Use when creating or updating skills.
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # Skill Creator
+
+<!-- vale Google.Headings = YES -->
 
 ## Principles
 
-- **Concise**: Only add context AI doesn't have.
-- **Progressive disclosure**: Metadata → SKILL.md → Resources
-- **Appropriate freedom**: High for flexible, low for fragile tasks.
+- **Concise**: add context the AI lacks.
+- **Progressive disclosure**: metadata → `SKILL.md` → resources
+- **Appropriate freedom**: high for flexible tasks and low for fragile tasks.
 
 ## Structure
 
@@ -19,19 +23,19 @@ skill-name/
 └── Optional: scripts/, references/, assets/
 ```
 
-- **SKILL.md**:
+- **`SKILL.md`**:
     - `name`: lowercase, hyphens, max 64 chars
     - `description`: max 1024 chars, third person, what + when
     - `compatibility`: opencode
     - Body: under 500 lines
-- **Naming**: Gerund form (`processing-pdfs`, `analyzing-data`)
+- **Naming**: gerund form, such as `processing-pdfs` or `analyzing-data`
 - **Description**: `Extract PDF text. Use when working with PDFs.`
 
 ## Formatting
 
-- **80 chars guideline**: Exceptions: URLs, code, tables
-- **Paths**: Forward slashes (`scripts/file.py`)
-- **Terminology**: Consistent throughout
+- **80 chars guideline**: exempt URLs, code, and tables
+- **Paths**: forward slashes, as in `scripts/file.py`
+- **Terminology**: consistent throughout
 
 ## Patterns
 
@@ -55,13 +59,13 @@ See [ADVANCED.md](ADVANCED.md)
 - [ ] Execute
 ```
 
-- **Feedback loops**: Validate → fix → repeat
+- **Feedback loops**: test → fix → repeat
 - **Templates**: `ALWAYS use: [template]` or `Adapt as needed: [...]`
-- **Examples**: Provide input/output pairs
+- **Examples**: provide input/output pairs
 
-## Anti-Patterns
+## Anti-patterns
 
-❌ Windows paths, vague descriptions, many options
+❌ Windows paths, vague descriptions, excessive options
 ❌ Time-sensitive info, nested references
 
 ## Development

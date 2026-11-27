@@ -8,7 +8,7 @@ tags:
 
 # Install Arch Linux without virtualization
 
-## Acquire an installation image
+## Download an installation image
 
 - <https://archlinux.org/download/>
 
@@ -48,13 +48,12 @@ and boot the live environment.
 <!-- editorconfig-checker-disable -->
 
 1. Press the power button while holding down the `F3` button.
-1. Since rescue mode screen is displayed, and then select "Start BIOS setup".
-1. When the “PHOENIX SECURECORE TECHNOLOGY SETUP” screen is displayed,
-   press the `↓` key and select "Secure Boot" menu, and press the `Enter` key.
-1. Press the `→` key, select "Clear All Secure Boot Settings", and press
-   the `Enter` key.
-1. Press the `↓` key, select "Exit", and `Enter` key.
-1. Select "Start from medium" to boot the live environment.
+1. On the rescue mode screen, select **Start BIOS setup**.
+1. On the `PHOENIX SECURECORE TECHNOLOGY SETUP` screen, press `↓` to select
+   **Secure Boot**, then press `Enter`.
+1. Press `→` to select **Clear All Secure Boot Settings**, then press `Enter`.
+1. Press `↓` to select **Exit**, then press `Enter`.
+1. Select **Start from medium** to boot the live environment.
 
 <!-- editorconfig-checker-enable -->
 

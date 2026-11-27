@@ -8,13 +8,16 @@ tags:
 
 # Install Arch Linux on WSL2
 
-I use WSL only at work because the security software
-and Mobile Device Management software
-at my current company do not support Linux Desktop.
-Probably work following setup.
+The author uses WSL at work and nowhere else because the company's security
+and mobile device management software doesn't support desktop Linux.
+The following setup may work in that environment.
 
-- Window Manager: [GlazeWM][glazewm-link]
-- Terminal Emulator: [WezTerm][wezterm-link]
+<!-- vale Google.Colons = NO -->
+
+- **Window Manager**: [GlazeWM][glazewm-link]
+- **Terminal Emulator**: [WezTerm][wezterm-link]
+
+<!-- vale Google.Colons = YES -->
 
 [package list](https://github.com/n4vysh/dotfiles/blob/main/home/.chezmoidata/packages.yaml)
 
@@ -35,7 +38,7 @@ if WezTerm v20240203.
 
 1. Close all WezTerm windows.
 2. Download `Microsoft.Windows.Console.ConPTY.1.24.260402001.nupkg` from the
-   [Microsoft Terminal v1.24.10921.0 release][conpty-release-link].
+   [Microsoft Terminal `v1.24.10921.0` release][conpty-release-link].
 3. Extract the downloaded NuGet package.
 4. Copy the following files into `C:\Program Files\WezTerm` with Administrator
    permissions, replacing the bundled files.

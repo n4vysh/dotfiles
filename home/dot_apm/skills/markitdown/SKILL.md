@@ -5,7 +5,7 @@ description: Use when converting files, documents, or URLs to Markdown.
 
 # MarkItDown
 
-Run the CLI via Bash and consume stdout by default.
+Run MarkItDown via Bash and read stdout by default.
 
 Supported inputs include:
 

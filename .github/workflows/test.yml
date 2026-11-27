@@ -41,5 +41,6 @@ jobs:
         with:
           # renovate: datasource=github-releases depName=jdx/mise
           version: "2026.9.12"
+          bootstrap: true
       - name: Run lefthook
         run: lefthook run pre-commit --all-files

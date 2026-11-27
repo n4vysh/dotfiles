@@ -3,7 +3,11 @@ name: kubectl
 description: Use when running kubectl commands.
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # kubectl
+
+<!-- vale Google.Headings = YES -->
 
 Place `--context`, `--namespace`, and `-n` after the subcommand.
 

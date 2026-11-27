@@ -3,23 +3,27 @@ name: ni
 description: Use ni command family for package manager operations. Use when handling Node package install, run, execute, update, remove, clean install, or dedupe workflows.
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # ni
+
+<!-- vale Google.Headings = YES -->
 
 Use `ni` command family instead of direct `npm`, `yarn`, `pnpm`, or `bun`
 commands.
 
-## Quick Rules
+## Quick rules
 
 - Use `ni` for install/add operations.
 - Use `nr` for npm scripts defined in `package.json`.
-- Use `nlx` for temporary package execution (`npx`/`dlx` style).
+- Use `nlx` for temporary package execution, like `npx` or `dlx`.
 - Use `nup` for upgrade operations.
 - Use `nun` for uninstall/remove operations.
 - Use `nci` for clean install.
 - Use `nd` for dedupe.
-- Use `na` only when the above commands cannot express the requested action.
+- Reserve `na` for actions the other commands don't support.
 
-## Command Selection
+## Command selection
 
 - **Install/add dependency**: `ni <pkg>`
 - **Run package.json script**: `nr <script>`
@@ -30,13 +34,13 @@ commands.
 - **Clean install**: `nci`
 - **Dedupe**: `nd`
 
-## Priority Order
+## Priority order
 
 1. Match to one of: `ni`, `nr`, `nlx`, `nup`, `nun`, `nci`, `nd`.
-2. If direct command execution in a repository is requested, prefer
+2. If the user requests direct command execution in a repository, prefer
    `na exec <command>`.
-3. If npm script execution is requested, prefer `nr <script>`.
-4. If none of the above can satisfy the request, fallback to `na ...`.
+3. If the user requests an npm script, prefer `nr <script>`.
+4. If no earlier command can handle the request, fall back to `na ...`.
 
 ## Examples
 
@@ -69,14 +73,13 @@ nci
 nd
 ```
 
-## Fallback Policy
+## Fallback policy
 
 Fallback to `na` when:
 
-- requested behavior is not representable by `ni`, `nr`, `nlx`, `nup`, `nun`,
-  `nci`, or `nd`
-- required subcommand/flag is unavailable in those commands
-- command mapping is unclear and `na` is needed to preserve exact behavior
+- none of `ni`, `nr`, `nlx`, `nup`, `nun`, `nci`, or `nd` can perform the request
+- those commands lack the required subcommand or flag
+- an unclear command mapping requires `na` to preserve exact behavior
 
 When falling back:
 

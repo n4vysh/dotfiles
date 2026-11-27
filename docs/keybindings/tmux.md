@@ -2,12 +2,12 @@
 icon: lucide/panels-top-left
 tags:
     - Keybindings
-    - Tmux
+    - tmux
 ---
 
-# Tmux
+# tmux
 
-prefix is `C-j`
+Use `C-j` as the prefix.
 
 | Key table    | Keys  | Description                                            |
 | :----------- | :---- | :----------------------------------------------------- |
@@ -20,7 +20,7 @@ prefix is `C-j`
 | root         | `C-v` | Create a new pane by horizontal split                  |
 | root         | `C-k` | List keybindings                                       |
 | root         | `C-m` | Show manual                                            |
-| root         | `e`   | Edit config of tmux                                    |
+| root         | `e`   | Edit tmux configuration                               |
 | root         | `C-e` | Edit and send commands                                 |
 | root         | `C-o` | Goto open-mode table                                   |
 | open-mode    | `b`   | Create session for BGM                                 |
@@ -38,4 +38,4 @@ prefix is `C-j`
 | open-mode    | `t`   | Open translate tool in new window                      |
 | open-mode    | `v`   | Open git client in new window                          |
 | copy-mode-vi | `C-t` | Translate selected text                                |
-| copy-mode-vi | `C-e` | Send selected file path to editor                      |
+| copy-mode-vi | `C-e` | Send selected path to editor                           |

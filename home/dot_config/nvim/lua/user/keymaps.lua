@@ -13,7 +13,7 @@ vim.keymap.set("i", "<Esc>", "<left><right><Esc>", {
 vim.keymap.set(
 	"n",
 	"<C-l>",
-	-- NOTE: lua function is not work
+	-- NOTE: the Lua function doesn't work here
 	[[<cmd>nohlsearch|diffupdate|normal! <C-l><CR><cmd>silent! Fidget suppress<CR><cmd>silent! lua require("notify").dismiss()<CR>]],
 	{
 		silent = true,

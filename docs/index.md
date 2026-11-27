@@ -12,7 +12,7 @@ Follow the [Arch Linux](installation/arch-linux.md) or
 [deploy and configure](usage.md) the dotfiles.
 
 Review the [applications](applications.md) and
-[keybindings](keybindings/keyd.md) for daily use.
+[keybindings](keybindings/keyd.md) for everyday use.
 
 ## ✨ Features
 
@@ -36,6 +36,9 @@ Review the [applications](applications.md) and
     - [Btrfs][btrfs-link]
     - [zstd][zstd-link]
 - Minimal latency [sound server][sound-server-link] with [PipeWire][pipe-wire-link]
+
+<!-- vale Google.Parens = NO -->
+
 - [Full-disk encryption (FDE)][fde-link]
     - [dm-crypt][dm-crypt-link]
     - [LVM][lvm-link]
@@ -58,10 +61,13 @@ Review the [applications](applications.md) and
     - [Tresorit][tresorit-link]
     - [Ente Photos][ente-photos-link]
     - [Obsidian][obsidian-link]
+
+<!-- vale Google.Parens = YES -->
+
 - Privacy focused web browsing
     - Search shortcuts for [DuckDuckGo][duckduckgo-link]
     - [Strict Enhanced Tracking Protection][strict-etp-link]
-    - [HTTPS-Only Mode][https-only-mode-link]
+    - [`HTTPS-Only Mode`][https-only-mode-link]
     - [Multi-Account Containers][multi-account-containers-link]
     - [uBlock Origin][ublock-origin-link]
     - [LibRedirect][libredirect-link]
@@ -73,10 +79,16 @@ Review the [applications](applications.md) and
 - Command abbreviation and snippets for pentesting with [zsh][zsh-link] and [pet][pet-link]
 - Available a large amount of cyber security tools with [BlackArch repository][blackarch-link]
 - Available prebuilt binaries with [Chaotic-AUR repository][chaotic-aur-link]
+
+<!-- vale Google.Parens = NO -->
+
 - Support for OSC
     - OSC 8 - hyperlinks (tmux + eza + rg + fd + delta + ls + less)
-    - OSC 52 - clipboard integration for copy only (tmux + neovim + lazygit)
+    - OSC 52 - clipboard integration (tmux + Neovim + lazygit)
     - OSC 133 - shell integration (tmux + powerlevel10k)
+
+<!-- vale Google.Parens = YES -->
+
 - Ergonomic keybinds with [keyd][keyd-link]
     - Thumb cluster
     - Dual function keys

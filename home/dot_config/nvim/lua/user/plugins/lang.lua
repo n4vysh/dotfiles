@@ -173,7 +173,7 @@ return {
 							desc = "Show LSP signature help",
 						})
 					)
-					-- NOTE: LSP refactoring keymaps (gr)
+					-- NOTE: use the gr prefix for LSP refactoring keymaps
 					-- https://github.com/neovim/neovim/pull/28650
 					vim.keymap.set(
 						"n",
@@ -232,7 +232,7 @@ return {
 						})
 					end
 
-					-- NOTE: disable LSP format to use formatter
+					-- NOTE: turn off LSP formatting to use the formatter
 					--       - lua_ls -> stylua
 					--       - jsonls -> prettier
 					if client.name == "lua_ls" or client.name == "jsonls" then
@@ -385,6 +385,22 @@ return {
 				},
 			})
 
+			vim.lsp.config("vale_ls", {
+				filetypes = vim.list_extend(
+					vim.deepcopy(vim.lsp.config.vale_ls.filetypes or {}),
+					{
+						"css",
+						"lua",
+						"javascript",
+						"javascriptreact",
+						"go",
+						"typescript",
+						"typescriptreact",
+						"python",
+					}
+				),
+			})
+
 			-- NOTE: user’s on_attach function override the default on_attach of eslint
 			--       https://github.com/neovim/nvim-lspconfig/issues/3837
 			local base_on_attach = vim.lsp.config.eslint.on_attach
@@ -451,9 +467,9 @@ return {
 							"!reference sequence",
 						},
 						schemaStore = {
-							-- NOTE: disable built-in schemaStore support and use SchemaStore.nvim
+							-- NOTE: turn off built-in schemaStore support in favor of SchemaStore.nvim
 							enable = false,
-							-- NOTE: Avoid TypeError: Cannot read properties of undefined (reading 'length')
+							-- Avoid the TypeError about reading 'length' from undefined
 							url = "",
 						},
 						schemas = schemas,
@@ -684,7 +700,7 @@ return {
 						local hlGroup = chunk[2]
 						table.insert(newVirtText, { chunkText, hlGroup })
 						chunkWidth = vim.fn.strdisplaywidth(chunkText)
-						-- str width returned from truncate() may less than 2nd argument, need padding
+						-- Pad the result if truncate returns a width below its second argument.
 						if curWidth + chunkWidth < targetWidth then
 							suffix = suffix
 								.. (" "):rep(
@@ -700,10 +716,9 @@ return {
 			end
 
 			local providers = {
-				-- NOTE: `nil` will use default value {'lsp', 'indent'}
+				-- NOTE: `nil` uses the default value {'lsp', 'indent'}
 				-- https://github.com/kevinhwang91/nvim-ufo/issues/6#issuecomment-1172346709
-				-- HACK: use tree-sitter-markdown instead of marksman
-				--       marksman not support folding
+				-- HACK: use tree-sitter-markdown because marksman doesn't support folding
 				markdown = { "treesitter", "indent" },
 			}
 			require("ufo").setup({
@@ -748,7 +763,7 @@ return {
 				},
 			},
 			lightbulb = {
-				-- NOTE: prioritize diagnostic signs over lightbulb signs
+				-- NOTE: give diagnostic signs precedence over lightbulb signs
 				sign_priority = 1,
 			},
 			outline = {

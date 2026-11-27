@@ -1,13 +1,13 @@
 ---
 name: terraform
-description: Use when running Terraform CLI commands.
+description: Use when running Terraform commands.
 ---
 
 # Terraform commands
 
 - Run Terraform in the current working directory by default.
 - For another configuration, set the Bash tool's `workdir`.
-- Do not use Terraform's `-chdir` option.
+- Don't use Terraform's `-chdir` option.
 - Preserve requested targets, variables, and state addresses.
 
 The local permission policy auto-approves these operations:

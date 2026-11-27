@@ -1,16 +1,20 @@
 ---
 name: opencode-command-execution
 description: Use when running shell commands, scripts, or interpreters.
-license: UNLICENSE
+license: Unlicense
 compatibility: opencode
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # OpenCode Command Execution
 
-## Working Directory
+<!-- vale Google.Headings = YES -->
 
-- Do not use command options that set the execution or target directory.
-- Do not pass absolute paths to those command options.
+## Working directory
+
+- Don't use command options that set the execution or target directory.
+- Don't pass absolute paths to those command options.
     - Examples:
         - `git -C`
         - `make -C`
@@ -18,17 +22,17 @@ compatibility: opencode
         - `terraform -chdir`
 - Run commands in the current working directory by default.
 - Use `workdir` in the `bash` tool input for another allowed directory.
-- This is required for safety and readability.
+- Follow this rule for safety and readability.
     - Execution stays within the current or allowed external directories.
     - Commands stay short without long absolute paths.
 
-## Command Execution Priority
+## Command execution priority
 
 - Prefer methods suitable for safe autonomous execution.
-- Prefer the simplest execution method in this order:
+- Prefer execution methods in this order:
     1. Direct shell commands.
-        - Prefer these for simple and clearly scoped operations.
-    2. Inline interpreters when shell commands are impractical.
+        - Prefer these for operations with a narrow, defined scope.
+    2. Inline interpreters when shell commands would complicate the task.
         - Review the command content before execution.
         - Examples:
             - Python
@@ -38,27 +42,27 @@ compatibility: opencode
         - Review the full content before execution.
         - Example:
             - `python3 - <<'PY'`
-    4. Script files only when complex logic requires them.
+    4. Script files when complex logic requires them.
         - Review the full script before execution.
-- Prefer direct shell commands when they are clear and sufficient.
-- Avoid temporary files when an earlier method is sufficient.
+- Prefer direct shell commands when they express the operation and meet its needs.
+- Avoid temporary files when an earlier method can handle the operation.
 
-## Execution Safety
+## Execution safety
 
 - Autonomous execution must remain within safe, intended operations.
-- Do not bypass security boundaries or permission controls.
+- Don't bypass security boundaries or permission controls.
     - Examples:
         - Sandbox escapes
         - Permission or approval bypasses
-- Do not access secrets or credentials unless explicitly required.
+- Don't access secrets or credentials unless the task explicitly requires them.
     - Examples:
         - API keys
         - Tokens
         - Private keys
-- Do not operate on production systems unless explicitly requested.
-- Do not perform destructive operations unless explicitly requested.
+- Don't operate on production systems unless the user explicitly requests it.
+- Don't perform destructive operations unless the user explicitly requests them.
 
-## Option Order
+## Option order
 
 - Place options after the subcommand when possible:
     - This keeps commands aligned with Bash tool permission rules.

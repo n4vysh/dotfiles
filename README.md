@@ -16,16 +16,20 @@
 [nowindow-link]: ./docs/assets/screenshots/no-window.png
 [lock-screen-link]: ./docs/assets/screenshots/lock-screen.png
 
+<!-- vale Google.Colons = NO -->
+
 - **Distro**: [Arch Linux][archlinux-link]
 - **Dotfiles Manager**: [chezmoi][chezmoi-link]
-- **Display Manager**: [ly][ly-link]
+- **Display Manager**: [Ly][ly-link]
 - **Window Manager**: [Hyprland][hyprland-link]
 - **Shell**: [Zsh][zsh-link]
 - **Editor**: [Neovim][neovim-link]
 - **Coding Agent**: [OpenCode][opencode-link]
-- **File Manager**: [yazi][yazi-link]
-- **Terminal Multiplexer**: [Tmux][tmux-link]
+- **File Manager**: [Yazi][yazi-link]
+- **Terminal Multiplexer**: [tmux][tmux-link]
 - **Terminal Emulator**: [Ghostty][ghostty-link]
+
+<!-- vale Google.Colons = YES -->
 
 [package list](./home/.chezmoidata/packages.yaml)
 
@@ -42,8 +46,12 @@
 
 ## ⚡️ Requirements
 
+<!-- vale Google.Parens = NO -->
+
 - [Arch Linux][archlinux-link]
   (installation guide: [native][install-guide-link] / [wsl][install-guide-wsl-link])
+
+<!-- vale Google.Parens = YES -->
 
 [install-guide-link]: ./docs/installation/arch-linux.md
 [install-guide-wsl-link]: ./docs/installation/wsl2.md
@@ -53,7 +61,7 @@
 ### Deploy dotfiles
 
 > [!CAUTION]
-> Do not use blindly. Running this will overwrite your dotfiles.
+> Don't run without a review. This overwrites your dotfiles.
 
 Deploy dotfiles to home directory following commands.
 
@@ -70,7 +78,7 @@ when running `chezmoi apply`.
 
 ## 📜 License
 
-This project distributed under the [Unlicense][unlicense-link].
-See the [UNLICENSE](./UNLICENSE) file for details.
+This project ships under the [Unlicense][unlicense-link].
+See the [`UNLICENSE`](./UNLICENSE) file for details.
 
 [unlicense-link]: https://choosealicense.com/licenses/unlicense/

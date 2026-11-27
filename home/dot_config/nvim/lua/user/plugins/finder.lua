@@ -157,7 +157,7 @@ return {
 			table.insert(vimgrep_arguments, "--glob")
 			table.insert(vimgrep_arguments, "!**/.git/*")
 
-			-- NOTE: Use custom action to select multiple files
+			-- NOTE: use a custom action to select more than one file
 			-- https://github.com/nvim-telescope/telescope.nvim/issues/1048#issuecomment-1679797700
 			local select_one_or_multi = function(prompt_bufnr)
 				local picker =

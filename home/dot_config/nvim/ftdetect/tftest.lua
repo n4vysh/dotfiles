@@ -5,7 +5,7 @@ do
 		group = augroup,
 		pattern = { "*.tftest.hcl" },
 		callback = function()
-			-- NOTE: Set filetype for none-ls terraform_fmt source
+			-- NOTE: set the filetype for the none-ls terraform_fmt source.
 			vim.opt_local.filetype = "terraform"
 			vim.opt_local.syntax = "hcl"
 			vim.diagnostic.enable(false)

@@ -42,7 +42,7 @@ do
 	})
 end
 
--- NOTE: Lua adaptation of vim-cool
+-- NOTE: lua adaptation of vim-cool
 -- https://www.reddit.com/r/neovim/comments/1ct2w2h/comment/l4bgvn1/
 do
 	local augroup = "auto_nohlsearch"

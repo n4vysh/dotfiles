@@ -161,6 +161,9 @@ pre-commit:
             run: actionlint {staged_files}
           - name: zizmor
             run: zizmor {staged_files}
+    - name: prose
+      glob: "**/*.{md,css,lua,js,jsx,go,ts,tsx,py}"
+      run: vale --no-global -- {staged_files}
     - name: etc
       group:
         jobs:

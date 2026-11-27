@@ -1,0 +1,27 @@
+chezmoi
+btop
+ctx7
+Firefox
+Ghostty
+GitHub
+GitLab
+Hyprland
+keyd
+lazydocker
+lazygit
+Ly
+marksman
+Metasploit Framework
+Neovim
+(?:OpenCode|opencode)
+pet
+rofi
+swaync
+tmux
+Tresorit
+waybar
+wlogout
+WPS Office
+Yazi
+yazi.nvim
+YASB

@@ -2,10 +2,10 @@
 icon: lucide/folder-open
 tags:
     - Keybindings
-    - yazi
+    - Yazi
 ---
 
-# yazi
+# Yazi
 
 | Keys      | Description                     |
 | :-------- | :------------------------------ |

@@ -60,7 +60,7 @@ if vim.g.neovide then
 	vim.g.neovide_padding_left = 15
 
 	options = vim.tbl_extend("force", options, {
-		-- NOTE: powerline symbols misaligned when set guifont
+		-- NOTE: setting the font can misalign Powerline symbols.
 		-- https://github.com/neovide/neovide/issues/2491
 		-- guifont = "Fira Code,Symbols Nerd Font Mono,Noto Sans Mono CJK JP,Noto Sans Symbols,Noto Sans Math",
 	})
@@ -85,7 +85,7 @@ vim.opt.clipboard = "unnamedplus"
 
 -- selene: allow(empty_if)
 if (vim.uv.fs_stat("/usr/bin/wslinfo") or {}).type == "file" then
-	-- WARN: do not use OSC 52 on Windows
+	-- WARN: don't use OSC 52 on Windows
 	--       use wl-copy to force LF instead of CRLF
 	vim.g.clipboard = {
 		name = "wl-copy and wl-paste",

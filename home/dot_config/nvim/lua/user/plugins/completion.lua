@@ -13,7 +13,7 @@ return {
 						compare.offset,
 						compare.exact,
 						-- compare.scopes,
-						-- NOTE: disable sorting of nvim-cmp
+						-- NOTE: turn off nvim-cmp sorting
 						-- https://github.com/hrsh7th/nvim-cmp/issues/766#issuecomment-1024909862
 						compare.sort_text,
 						compare.score,

@@ -9,7 +9,7 @@ description: Use when running git commands or creating commits.
 
 - Run Git in the current working directory by default.
 - For another repository, set the Bash tool's `workdir`.
-- Do not use `git -C`.
+- Don't use `git -C`.
 
 ## Branch
 
@@ -44,6 +44,13 @@ Format:
 
 Types:
 
+<!-- vale Google.Parens = NO -->
+<!-- vale Google.Contractions = NO -->
+<!-- vale Google.We = NO -->
+<!-- vale write-good.Adverbs = NO -->
+<!-- vale write-good.Weasel = NO -->
+<!-- vale write-good.TooWordy = NO -->
+
 | commit type  | emoji (unicode)  | emoji (shortcode)     | description                                                    |
 | :----------- | :--------------- | :-------------------- | :------------------------------------------------------------- |
 | `feat`       | ✨               | `:sparkles:`          | A new feature                                                  |
@@ -57,6 +64,13 @@ Types:
 | `ci`         | 💚               | `:green_heart:`       | Changes to our CI configuration files and scripts              |
 | `chore`      | 🔨               | `:hammer:`            | Other changes that don't modify src or test files              |
 | `revert`     | ⏪️               | `:rewind:`            | Reverts a previous commit                                      |
+
+<!-- vale Google.Parens = YES -->
+<!-- vale Google.Contractions = YES -->
+<!-- vale Google.We = YES -->
+<!-- vale write-good.Adverbs = YES -->
+<!-- vale write-good.Weasel = YES -->
+<!-- vale write-good.TooWordy = YES -->
 
 Example:
 

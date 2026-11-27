@@ -3,7 +3,7 @@
 ## Requirements
 
 - Arch Linux
-- mise (v2026.9.9 or newer)
+- mise v2026.9.9 or newer
 
 ## Development environment
 
@@ -15,7 +15,7 @@ mise bootstrap --yes
 
 Select a task interactively with `mise run`, or list tasks with `mise tasks ls`.
 
-## Validate changes
+## Check changes
 
 Run all repository checks with [lefthook][lefthook-link]:
 
@@ -29,18 +29,19 @@ Format supported files:
 mise run fmt
 ```
 
-| Target type     | Formatter / Linter / Testing framework                                                |
-| :-------------- | :------------------------------------------------------------------------------------ |
-| all files       | [editorconfig-checker][ec-link] / [typos][typos-link] / [ls-lint][ls-lint-link] / [gitleaks][gitleaks-link]      |
-| JSON files      | [prettier][prettier-link]                                                             |
-| YAML files      | [yamlfmt][yamlfmt-link] / [yamllint][yamllint-link]                                   |
-| TOML files      | [taplo][taplo-link]                                                                   |
-| Markdown files  | [rumdl][rumdl-link] / [lychee][lychee-link]                                           |
-| shell scripts   | [shfmt][shfmt-link] / [shellharden][shellharden-link] / [shellcheck][shellcheck-link] |
-| lua files       | [selene][selene-link] / [stylua][stylua-link]                                         |
-| etc files       | [bats][bats-link]                                                                     |
-| CI/CD           | [actionlint][actionlint-link] / [zizmor][zizmor-link]                                 |
-| commit messages | [commitlint][commitlint-link]                                                         |
+| Target type     | Formatter / Linter / Testing framework                                                                      |
+| :-------------- | :---------------------------------------------------------------------------------------------------------- |
+| all files       | [editorconfig-checker][ec-link] / [typos][typos-link] / [ls-lint][ls-lint-link] / [gitleaks][gitleaks-link] |
+| JSON files      | [prettier][prettier-link]                                                                                   |
+| YAML files      | [yamlfmt][yamlfmt-link] / [yamllint][yamllint-link]                                                         |
+| TOML files      | [taplo][taplo-link]                                                                                         |
+| Markdown files  | [rumdl][rumdl-link] / [lychee][lychee-link]                                                                 |
+| shell scripts   | [shfmt][shfmt-link] / [shellharden][shellharden-link] / [shellcheck][shellcheck-link]                       |
+| lua files       | [selene][selene-link] / [stylua][stylua-link]                                                               |
+| etc files       | [bats][bats-link]                                                                                           |
+| prose           | [Vale][vale-link]                                                                                           |
+| CI/CD           | [actionlint][actionlint-link] / [zizmor][zizmor-link]                                                       |
+| commit messages | [commitlint][commitlint-link]                                                                               |
 
 [lefthook-link]: https://github.com/evilmartians/lefthook
 [ec-link]: https://github.com/editorconfig-checker/editorconfig-checker
@@ -59,6 +60,7 @@ mise run fmt
 [selene-link]: https://github.com/Kampfkarren/selene
 [stylua-link]: https://github.com/JohnnyMorganz/StyLua
 [bats-link]: https://github.com/bats-core/bats-core
+[vale-link]: https://github.com/vale-cli/vale
 [actionlint-link]: https://github.com/rhysd/actionlint
 [zizmor-link]: https://github.com/zizmorcore/zizmor
 [commitlint-link]: https://github.com/conventional-changelog/commitlint
@@ -75,7 +77,7 @@ mise run docs
 
 Save screenshots to `docs/assets/screenshots/` with the following tasks.
 
-Capture the login screen with `fbgrab` (requires `sudo`):
+Capture the login screen with `fbgrab`. This task requires `sudo`:
 
 ```sh
 mise run screenshot:login-screen

@@ -35,6 +35,7 @@ ls:
         .*: snake_case
 ignore:
   - .mise
+  - styles # Vale packages and vocabularies
   - test/helper
   - home/dot_config/mise/locks
   - .zensical/site

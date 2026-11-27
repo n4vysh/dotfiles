@@ -24,7 +24,7 @@ user_pref("browser.contentblocking.category", "strict");
 user_pref("dom.private-attribution.submission.enabled", false);
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 user_pref("browser.translations.automaticallyPopup", false);
-// use TWP addon instead of firefox translations
+// Use the TWP add-on instead of Firefox Translations.
 user_pref("browser.translations.enable", false);
 
 user_pref("tridactyl.unfixedamo_removed", true);

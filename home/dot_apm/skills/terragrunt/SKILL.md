@@ -1,6 +1,6 @@
 ---
 name: terragrunt
-description: Use when running Terragrunt CLI commands.
+description: Use when running Terragrunt commands.
 ---
 
 # Terragrunt commands

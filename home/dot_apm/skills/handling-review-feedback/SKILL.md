@@ -3,7 +3,11 @@ name: handling-review-feedback
 description: Handle review feedback on GitHub and GitLab.
 ---
 
+<!-- vale Google.Headings = NO -->
+
 # Handling Review Feedback
+
+<!-- vale Google.Headings = YES -->
 
 - Use pending reviews on GitHub.
 - Use draft notes on GitLab.
@@ -13,8 +17,8 @@ description: Handle review feedback on GitHub and GitLab.
     - Include commit short hash in reply.
     - Ask reviewer to confirm changes.
     - Use `\` for line breaks in reply.
-    - Keep commit IDs unquoted so that they are automatically linked.
-- Do not resolve to conversation before reviewer confirmation.
+    - Keep commit IDs unquoted so the platform can link them.
+- Don't resolve the conversation before the reviewer confirms.
 
 ## Examples
 
@@ -35,7 +39,7 @@ Reply:
 
 Feedback:
 
-> Please handle the case where `user` is nil.
+> Please handle a nil `user`.
 
 Reply:
 

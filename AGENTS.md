@@ -1,28 +1,28 @@
 # dotfiles
 
-Chezmoi-managed dotfiles for Arch Linux.
+User-specific configuration files for Arch Linux
 
 ## Commands
 
-- `chezmoi add <path>`: Add an existing file to the source state.
-- `chezmoi re-add <path>`: Update a managed source file from deployment.
-- `chezmoi diff`: Show pending deployment changes.
-- `chezmoi apply`: Deploy managed files and run chezmoi scripts.
-- `lefthook run pre-commit --all-files`: Validate all files.
+- `chezmoi add <path>`: add an existing file to the source state.
+- `chezmoi re-add <path>`: update a managed source file from deployment.
+- `chezmoi diff`: show pending deployment changes.
+- `chezmoi apply`: deploy managed files and run chezmoi scripts.
+- `lefthook run pre-commit --all-files`: run checks on all files.
 
-## Project Structure
+## Project structure
 
-- `docs/`: Installation guides and screenshots.
-- `home/`: Managed user dotfiles.
-- `extras/`: Manual setup files.
-- `scripts/`: Bootstrap and maintenance scripts.
-- `system/boot/`: Boot loader configuration.
-- `system/etc/`: System-wide configuration.
-- `test/`: System and user environment tests.
+- `docs/`: installation guides and screenshots.
+- `home/`: managed user dotfiles.
+- `extras/`: manual setup files.
+- `scripts/`: bootstrap and maintenance scripts.
+- `system/boot/`: boot loader configuration.
+- `system/etc/`: system-wide configuration.
+- `test/`: system and user environment tests.
 
 ## Safety
 
-Do not run without explicit approval:
+Don't run without explicit approval:
 
 - `chezmoi apply`
 - `./scripts/bootstrap.bash`

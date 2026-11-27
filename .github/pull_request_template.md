@@ -1,7 +1,9 @@
+<!-- vale proselint.Annotations = NO -->
+
 ## Background
 
 > [!NOTE]  
-> Why is this needed? Which issue does it close?
+> Why do you need this change? Which issue does it close?
 
 ## Changes
 
@@ -15,17 +17,18 @@
 
 ## Checklist
 
-- [ ] I have tested my changes locally.
-- [ ] I have not included unrelated changes in this PR.
+- [ ] Tested the changes locally.
+- [ ] Included changes relevant to this PR.
 
-## Review Points
+## Review points
 
 > [!NOTE]  
 > What should reviewers focus on?
 
-## Related Links
+## Related links
 
 > [!NOTE]  
-> Are there any related links for this PR?
+> Add any links related to this PR.
 
+<!-- vale proselint.Annotations = YES -->
 <!-- rumdl-disable-file MD041 -->

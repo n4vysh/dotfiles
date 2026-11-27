@@ -24,7 +24,7 @@ return {
 	},
 	{
 		"tpope/vim-abolish",
-		-- NOTE: use only coercion
+		-- NOTE: limit usage to coercion.
 		keys = {
 			"crc",
 			"crp",
@@ -89,7 +89,7 @@ return {
 			vim.g.VM_maps = {
 				["Add Cursor Down"] = "<M-j>",
 				["Add Cursor Up"] = "<M-k>",
-				-- NOTE: disable backspace and <C-w> mapping for autopairs
+				-- NOTE: turn off the Backspace and <C-w> mappings for autopairs
 				-- https://github.com/mg979/vim-visual-multi/issues/172#issuecomment-1092293500
 				["I BS"] = "",
 				["I CtrlW"] = "",
@@ -102,7 +102,7 @@ return {
 				["gs"] = "^",
 			}
 
-			-- NOTE: Use clipboard
+			-- NOTE: use the clipboard.
 			-- https://github.com/mg979/vim-visual-multi/issues/116#issuecomment-639322793
 			vim.cmd(
 				[[autocmd User visual_multi_mappings nmap <buffer> p "+<Plug>(VM-p-Paste)]]
@@ -269,7 +269,7 @@ return {
 				mode = { "n", "x" },
 				desc = "Add debug print_var",
 			},
-			-- NOTE: normal mode only
+			-- NOTE: restrict to normal mode
 			{
 				"<space>ree",
 				function()
@@ -313,7 +313,7 @@ return {
 				mode = { "n" },
 				desc = "Cleanup debug print",
 			},
-			-- NOTE: visual mode only
+			-- NOTE: restrict to visual mode
 			{
 				"<space>ree",
 				function()

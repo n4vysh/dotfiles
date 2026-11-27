@@ -1,11 +1,15 @@
 ---
 name: glab-mr
-description: Use when you need to inspect GitLab merge requests from CLI, including MR details, diffs, comments/system logs, and commit history context.
+description: Use when inspecting GitLab merge requests with glab, including MR details, diffs, comments, system logs, and commit history.
 ---
+
+<!-- vale Google.Headings = NO -->
 
 # glab mr
 
-Use this skill to inspect GitLab merge requests from the CLI.
+<!-- vale Google.Headings = YES -->
+
+Use `glab` to inspect GitLab merge requests.
 
 ## Examples
 

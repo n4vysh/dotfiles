@@ -1,18 +1,18 @@
 ---
 name: opencode-playground
 description: Use before creating temporary data outside the workspace.
-license: UNLICENSE
+license: Unlicense
 compatibility: opencode
 ---
 
 # OpenCode playground
 
-Store temporary files outside the workspace only under:
+Restrict temporary files outside the workspace to:
 
 ```text
 ~/Workspaces/localhost/tmp/opencode-playground/
 ```
 
-- Do not use `/tmp` or another external directory as a fallback.
+- Don't use `/tmp` or another external directory as a fallback.
 - Keep task-specific temporary files contained under this directory.
 - The OpenCode external-directory permission already allows this path.
