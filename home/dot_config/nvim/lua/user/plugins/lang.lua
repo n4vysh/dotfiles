@@ -490,6 +490,7 @@ return {
 
 			require("mason-lspconfig").setup({
 				ensure_installed = {
+					"astro",
 					"bashls", -- NOTE: require shellcheck for linting from bashls
 					"biome",
 					"cssls",
