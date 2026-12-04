@@ -914,13 +914,6 @@ hl.window_rule({
 
 -- Blur
 hl.layer_rule({
-    name = "rofi",
-    match = { namespace = "rofi" },
-
-    blur = true,
-})
-
-hl.layer_rule({
     name = "wlogout",
     match = { namespace = "logout_dialog" },
 
