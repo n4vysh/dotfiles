@@ -6,6 +6,7 @@ Type=simple
 ExecStart=%h/.local/share/mise/shims/ob sync --continuous --path %h/Documents
 Restart=on-failure
 RestartSec=30s
+TimeoutStopSec=10s
 
 [Install]
 WantedBy=default.target
