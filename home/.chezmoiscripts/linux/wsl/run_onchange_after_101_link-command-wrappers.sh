@@ -8,6 +8,6 @@ if ! [ -f /usr/bin/wslinfo ]; then
 fi
 
 gum log --level info 'Link command wrappers for WSL'
-for name in firefox wl-paste xdg-open nmap notify-send; do
+for name in firefox wl-paste xdg-open nmap ssh notify-send; do
 	ln -sfn "wsl-$name" "$HOME/.local/bin/$name"
 done

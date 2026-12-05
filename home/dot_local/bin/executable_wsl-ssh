@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# NOTE: use ssh agent feature of password manager on windows
+exec /mnt/c/Windows/System32/OpenSSH/ssh.exe "$@"

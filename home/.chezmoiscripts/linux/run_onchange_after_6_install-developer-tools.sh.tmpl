@@ -30,13 +30,17 @@ sudo wordlistctl fetch fasttrack
 sudo wordlistctl fetch subdomains-top1million-5000
 
 gum log --level info 'Set java version for burp'
-sudo archlinux-java set "$(
-	archlinux-java status |
-		grep 'java-.*-openjdk' |
-		awk '{print $1}' |
-		sort |
-		tail -1
-)"
+if type archlinux-java >/dev/null 2>&1; then
+	sudo archlinux-java set "$(
+		archlinux-java status |
+			grep 'java-.*-openjdk' |
+			awk '{print $1}' |
+			sort |
+			tail -1
+	)"
+else
+	gum log --level warn 'archlinux-java not found -- skipping'
+fi
 
 # NOTE: run a script when mise file changes
 # https://www.chezmoi.io/user-guide/use-scripts-to-perform-actions/#run-a-script-when-the-contents-of-another-file-changes
