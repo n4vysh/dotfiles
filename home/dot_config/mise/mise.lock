@@ -884,6 +884,16 @@ checksum = "sha256:b33f84c73d42cb592bea5d84c431030b1e97784817693380dfcec7d9575f8
 url = "https://github.com/oxipng/oxipng/releases/download/v10.2.0/oxipng-10.2.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/oxipng/oxipng/releases/assets/506927568"
 
+[[tools.pi]]
+version = "1.7.0"
+backend = "aqua:earendil-works/pi"
+specifiers = ["1.7.0"]
+
+[tools.pi."platforms.linux-x64"]
+checksum = "sha256:42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a"
+url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243839"
+
 [[tools.pluto]]
 version = "5.24.0"
 backend = "aqua:FairwindsOps/pluto"

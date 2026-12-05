@@ -147,6 +147,7 @@ mkdir -p "$HOME/.config/opencode"
 ln -sfT "$HOME/.config/opencode/node_modules" \
   "$XDG_DATA_HOME/chezmoi/home/dot_config/opencode/node_modules"
 ''' }
+pi = "1.7.0"
 "npm:acpx" = "0.19.4"
 claude-code = "2.1.308"
 codex = { version = "0.164.0", postinstall = '''
@@ -157,6 +158,7 @@ nono completion zsh >~/.zshrc.d/site-functions/_nono
 nono pull nolabs-ai/opencode@0.4.2
 nono pull nolabs-ai/claude@0.1.4
 nono pull nolabs-ai/codex@0.2.3
+nono pull nolabs-ai/pi@0.2.2
 nono profile schema \
   --output "$XDG_DATA_HOME/chezmoi/home/dot_config/nono/nono-profile.schema.json"
 ''' }
