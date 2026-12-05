@@ -88,3 +88,6 @@ indent_size = 4
 
 [home/private_dot_ssh/private_id_*.pub]
 trim_trailing_whitespace = false
+
+[home/dot_config/tokscale/settings.json]
+insert_final_newline = false

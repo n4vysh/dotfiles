@@ -1,6 +1,7 @@
 home/dot_docker/config.json
 home/dot_config/nvim/lazy-lock.json
 home/dot_config/opencode/package.json
+home/dot_config/tokscale/settings.json
 home/dot_config/mozilla/firefox/private_*.default-release/user.js
 extras/firefox/libredirect.json
 .mise/locks/**

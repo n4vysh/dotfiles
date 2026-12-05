@@ -1,0 +1,117 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      tokscale:
+        specifier: 4.23.1
+        version: 4.23.1
+
+packages:
+
+  '@tokscale/cli-android-arm64@4.23.1':
+    resolution: {integrity: sha512-NC6K+d/0FwIVOQ0+ksD8L9m0rO9UplYdvwTU2bfEc69crsFajY+dnus26qMmkT5guQBOd25kZrBo/Pm9ue4HTg==}
+    cpu: [arm64]
+    os: [android]
+
+  '@tokscale/cli-darwin-arm64@4.23.1':
+    resolution: {integrity: sha512-gbhilXteeyeCl0yDu2VrLtt6F1TAu8pquIsIngcXXcBJ245y2GW8kUkbvMku1MABN3R/HorcWA6XUhMXVyhN6Q==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@tokscale/cli-darwin-x64@4.23.1':
+    resolution: {integrity: sha512-btgeCxV+H3tUaz5nsgmTnE0mNtQQQsaGdEUP4pfAshmLN/5Yi2BpuMYydKhccxoVayTShuScjrRujxq/sa38qg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@tokscale/cli-linux-arm64-gnu@4.23.1':
+    resolution: {integrity: sha512-xUauHNdh2N9o+ahLcjmD2Gaqnh92OkrqPD0VDQTY92nPSLAeAufUntk8Jfea3RjNGCMtgpQJw0z7bmwX5/WPVg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tokscale/cli-linux-arm64-musl@4.23.1':
+    resolution: {integrity: sha512-Ob09XA3pSDhq9pcRpPn6P/DOytVytHePEzZDPsTLBgLEgJJni0A6PbKbhbyCuetCrPT9Ok1Gz5rdxFg3yL+8gg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@tokscale/cli-linux-x64-gnu@4.23.1':
+    resolution: {integrity: sha512-U0ka/ZNfklz+2SiyW9SnGU4d3Us7GER/lnTek8Acnw8p9fe6xDRG52duViwpWuf+tDJMaz+4PVH7LGY5b18I7g==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tokscale/cli-linux-x64-musl@4.23.1':
+    resolution: {integrity: sha512-qAsW3ZYl5WoL1xva+4l/ckI4xgDPwAWuKJBrILlKitP5RbBu7Av4YTy7bOF+pAR92Y6nGR9GA3taYDXoDB4mIQ==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@tokscale/cli-win32-arm64-msvc@4.23.1':
+    resolution: {integrity: sha512-b7jgcQQLpx3hlfU8ybD9BbxAGHbfB9d4xCb9IztGqCHMaGxCcNKtzfGaqmJk3qlyw3JEekke+PT3rKHBRA43Gg==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@tokscale/cli-win32-x64-msvc@4.23.1':
+    resolution: {integrity: sha512-EhHOtkx8QgEN4RGee3xfgTAc+uKWUuXjmfo9sLRkVQpHJR1QSwUbU5OjnqdiBdky/qEpdlNtNKa8swXHcPZi/g==}
+    cpu: [x64]
+    os: [win32]
+
+  '@tokscale/cli@4.23.1':
+    resolution: {integrity: sha512-ueFyAZUrS+PPMn3KSlE5GB2mNgjb8b97KXiNRr39NWvHvM8AJ32Ni/vd6lKa4xEjyMY8QF9Xur0d8WT12MKyAA==}
+    hasBin: true
+
+  tokscale@4.23.1:
+    resolution: {integrity: sha512-mSZAGT24apdt8mESc4+d4LX1x2GTBwjrxWjI7fP8NwWqvDsM2nASvJyePC7DwAZpimH2cIJ3XMaEkwwz3t15cg==}
+    hasBin: true
+
+snapshots:
+
+  '@tokscale/cli-android-arm64@4.23.1':
+    optional: true
+
+  '@tokscale/cli-darwin-arm64@4.23.1':
+    optional: true
+
+  '@tokscale/cli-darwin-x64@4.23.1':
+    optional: true
+
+  '@tokscale/cli-linux-arm64-gnu@4.23.1':
+    optional: true
+
+  '@tokscale/cli-linux-arm64-musl@4.23.1':
+    optional: true
+
+  '@tokscale/cli-linux-x64-gnu@4.23.1':
+    optional: true
+
+  '@tokscale/cli-linux-x64-musl@4.23.1':
+    optional: true
+
+  '@tokscale/cli-win32-arm64-msvc@4.23.1':
+    optional: true
+
+  '@tokscale/cli-win32-x64-msvc@4.23.1':
+    optional: true
+
+  '@tokscale/cli@4.23.1':
+    optionalDependencies:
+      '@tokscale/cli-android-arm64': 4.23.1
+      '@tokscale/cli-darwin-arm64': 4.23.1
+      '@tokscale/cli-darwin-x64': 4.23.1
+      '@tokscale/cli-linux-arm64-gnu': 4.23.1
+      '@tokscale/cli-linux-arm64-musl': 4.23.1
+      '@tokscale/cli-linux-x64-gnu': 4.23.1
+      '@tokscale/cli-linux-x64-musl': 4.23.1
+      '@tokscale/cli-win32-arm64-msvc': 4.23.1
+      '@tokscale/cli-win32-x64-msvc': 4.23.1
+
+  tokscale@4.23.1:
+    dependencies:
+      '@tokscale/cli': 4.23.1
