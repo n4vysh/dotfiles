@@ -35,7 +35,6 @@
       base: &systemd_user_base_services
         - docker.socket
       desktop: &systemd_user_desktop_services
-        - gcr-ssh-agent.socket
         - espanso.service
         - hypridle.service
         - hyprpaper.service

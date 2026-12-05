@@ -97,6 +97,7 @@ rules:
       - satty
       - sheldon
       - sqlfluff
+      - ssh
       - stylelint
       - stylua
       - swaync

@@ -85,3 +85,6 @@ insert_final_newline = false
 [home/dot_config/hypr/*.{conf,lua}]
 indent_style = space
 indent_size = 4
+
+[home/private_dot_ssh/private_id_*.pub]
+trim_trailing_whitespace = false

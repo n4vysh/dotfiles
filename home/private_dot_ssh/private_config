@@ -1,0 +1,13 @@
+Include ~/.ssh/config.local
+
+# ssh over the https port
+Host github.com
+  HostName ssh.github.com
+  User git
+  Port 443
+  IdentityFile ~/.ssh/id_ed25519.pub
+  IdentitiesOnly yes
+
+Host *
+  Compression yes
+  IdentityAgent ~/.1password/agent.sock
