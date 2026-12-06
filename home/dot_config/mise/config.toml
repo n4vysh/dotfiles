@@ -290,6 +290,7 @@ terraform-docs = "0.20.0"
 terraform-ls = "0.38.1"
 tflint = "0.65.0"
 terragrunt = "1.2.1"
+checkov = "3.3.30"
 "go:github.com/hashicorp/hcl/v2/cmd/hclfmt" = "v2.24.0"
 
 ## kubernetes

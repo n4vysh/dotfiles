@@ -229,6 +229,12 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-linux-x64
 checksum = "sha256:6e9c37098b293920aed28bfb51ab240e26d23bfdd9bbfecb3ad428ac166549bc"
 url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-linux-x64-musl-baseline.zip"
 
+[[tools.checkov]]
+version = "3.3.30"
+backend = "pypi:checkov"
+specifiers = ["3.3.30"]
+uv = { path = "locks/checkov/3.3.30", digest = "sha256:b13e6a612ae88e5de48262204a1b61927ccec5a631e5543dc1274192711015d5" }
+
 [[tools.claude-code]]
 version = "2.1.308"
 backend = "aqua:anthropics/claude-code"
