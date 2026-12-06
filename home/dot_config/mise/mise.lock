@@ -187,6 +187,32 @@ specifiers = ["2.38.4"]
 checksum = "sha256:10ab32a95b27138d7cc1c1ac4ebb4d3acab60cd0a0df2fc37c4e2c440ed40bce"
 url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.38.4.zip"
 
+[[tools.awsdac]]
+version = "0.24"
+backend = "github:awslabs/diagram-as-code"
+specifiers = ["0.24"]
+
+[tools.awsdac.options]
+matching_regex = "^awsdac-v"
+
+[tools.awsdac."platforms.linux-x64"]
+checksum = "sha256:597fc1b24af040f1bd3eaf33cb2c63bd0d2f50599faf74ff5c60ea5f870eb49c"
+url = "https://github.com/awslabs/diagram-as-code/releases/download/v0.24/awsdac-v0.24_linux-amd64.zip"
+url_api = "https://api.github.com/repos/awslabs/diagram-as-code/releases/assets/530461751"
+
+[[tools.awsdac-mcp-server]]
+version = "0.24"
+backend = "github:awslabs/diagram-as-code"
+specifiers = ["0.24"]
+
+[tools.awsdac-mcp-server.options]
+matching_regex = "^awsdac-mcp-server-v"
+
+[tools.awsdac-mcp-server."platforms.linux-x64"]
+checksum = "sha256:44f97fdb13f9f25958b6302c08a3c5fe349e3bb6bd0c1ca137e958c7c12cc76c"
+url = "https://github.com/awslabs/diagram-as-code/releases/download/v0.24/awsdac-mcp-server-v0.24_linux-amd64.zip"
+url_api = "https://api.github.com/repos/awslabs/diagram-as-code/releases/assets/530461720"
+
 [[tools.bats]]
 version = "1.14.0"
 backend = "aqua:bats-core/bats-core"

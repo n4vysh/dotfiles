@@ -661,6 +661,7 @@
           "AWS_REGION": "ap-northeast-1"
         }
       },
+      "awsdac": { "disabled": false, "type": "local", "command": ["awsdac-mcp-server"] },
       "kubernetes": {
         "disabled": true,
         "type": "local",

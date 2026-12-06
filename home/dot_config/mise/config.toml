@@ -56,6 +56,10 @@ AWS_VAULT_PASS_PREFIX = "aws-vault"
 "~/.local/share/bats/bats-assert" = { url = "https://github.com/bats-core/bats-assert.git", ref = "v2.2.4" }
 "~/.local/share/bats/bats-file" = { url = "https://github.com/bats-core/bats-file.git", ref = "v0.4.0" }
 
+[tool_alias]
+awsdac = "github:awslabs/diagram-as-code"
+awsdac-mcp-server = "github:awslabs/diagram-as-code"
+
 [tools]
 # General
 editorconfig-checker = "4.0.1"
@@ -186,6 +190,7 @@ claude-powerline = "1.30.1"
 "npm:tokscale" = "4.23.1"
 ## mcp
 "pypi:mcp-proxy-for-aws" = "1.6.4"
+awsdac-mcp-server = { version = "0.24", matching_regex = "^awsdac-mcp-server-v" }
 "aqua:containers/kubernetes-mcp-server" = "0.0.66"
 "go:github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server" = "1.2.0"
 "aqua:grafana/mcp-grafana" = "1.1.0"
@@ -250,6 +255,7 @@ fi
 _bash_complete -C aws_completer
 EOF
 ''' }
+awsdac = { version = "0.24", matching_regex = "^awsdac-v" }
 aws-vault = { version = "7.13.3", postinstall = '''
 aws-vault --completion-script-zsh >~/.zshrc.d/site-functions/_aws-vault
 ''' }
