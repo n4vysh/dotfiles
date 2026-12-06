@@ -923,10 +923,10 @@ backend = "npm:prettier"
 specifiers = ["3.9.6"]
 
 [[tools."pypi:litellm"]]
-version = "1.88.0"
+version = "1.110.2"
 backend = "pypi:litellm"
-specifiers = ["1.88.0"]
-uv = { path = "locks/pypi-litellm/1.88.0~b88a16cb", digest = "sha256:1a96cda92bc59c3710484da5776534e70063b515bfde16fa5cd8109fe7f0de92" }
+specifiers = ["1.110.2"]
+uv = { path = "locks/pypi-litellm/1.110.2~b88a16cb", digest = "sha256:7a112df54267271c6d5ba4c6c442767a9c142351216eb4ee975a16f5e34f73e3" }
 
 [tools."pypi:litellm".options]
 extras = "proxy,extra_proxy"
