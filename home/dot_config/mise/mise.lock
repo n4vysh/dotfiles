@@ -866,10 +866,10 @@ backend = "npm:tokscale"
 specifiers = ["4.23.1"]
 
 [[tools.opencode]]
-version = "2.4.2"
-aube = { path = "locks/opencode/2.4.2~009061c2", digest = "sha256:e2c041c208838433713c3f73ff7c42a6447e32b5f2d0cefdc7aee3697b8804ff" }
+version = "2.4.5"
+aube = { path = "locks/opencode/2.4.5~009061c2", digest = "sha256:ebf070cab132c572aeaea99ce815a645ec42461180261abb9c258c98c137a936" }
 backend = "npm:@opencode/cli"
-specifiers = ["2.4.2"]
+specifiers = ["2.4.5"]
 
 [tools.opencode.options]
 allow_builds = '["@opencode/cli"]'
