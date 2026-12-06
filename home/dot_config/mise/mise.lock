@@ -971,13 +971,13 @@ specifiers = ["0.0.57"]
 uv = { path = "locks/pypi-zensical/0.0.57", digest = "sha256:1ab2528b765020d15d2e6364aa8c07cf593c4268b1d5dfd9563d313333b2cce3" }
 
 [[tools.python]]
-version = "3.13.17"
+version = "3.14.10"
 backend = "core:python"
-specifiers = ["3.13.17"]
+specifiers = ["3.14.10"]
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:f829adc9d888e76c8801b4799ed444188d35239fcae3a9808a99ec5cb0d8d92c"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.13.17+20261021-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.rtk]]
