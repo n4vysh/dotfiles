@@ -434,8 +434,7 @@ IsLauncher := false
 		global IsLauncher
 		if ! GetKeyState("Shift") {
 			if ! (PID := ProcessExist("ms-teams.exe")) {
-				; NOTE: pin teams to task bar before use
-				Send("#4")
+						Run("ms-teams.exe")
 			}
 			IsLauncher := false
 		}
