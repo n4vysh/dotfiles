@@ -4,7 +4,8 @@
     "name": "tokyonight"
   },
   "session": {
-    "thinking": "show"
+    "thinking": "show",
+    "verbosity": "medium"
   },
   "keybinds": {
     "agent.cycle": "tab",
