@@ -226,7 +226,7 @@ python = { version = "3.14.10", postinstall = '''
 chmod go-w $XDG_DATA_HOME/mise/installs/python/*/bin/python*
 chmod go-w $XDG_DATA_HOME/mise/installs/python/*/bin/python
 ''' }
-uv = { version = "0.13.5", postinstall = '''
+uv = { version = "0.13.9", postinstall = '''
 uv generate-shell-completion zsh >~/.zshrc.d/site-functions/_uv
 ''' }
 ruff = { version = "0.16.3", postinstall = '''
