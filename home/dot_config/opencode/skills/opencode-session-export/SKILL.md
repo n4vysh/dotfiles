@@ -30,13 +30,13 @@ Use the selected session ID with the export command.
 Print the persisted session data as JSON to standard output:
 
 ```sh
-opencode export <session-id>
+opencode session export <session-id>
 ```
 
 Reserve sanitization for cases where redaction takes priority over completeness:
 
 ```sh
-opencode export --sanitize <session-id>
+opencode session export --sanitize <session-id>
 ```
 
 ## Safety
