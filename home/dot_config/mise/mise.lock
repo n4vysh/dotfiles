@@ -1119,14 +1119,14 @@ checksum = "sha256:c5869f946b0d17e2c13157dc3bc2aea87fab12d39ac17b3a198102332e79b
 url = "https://releases.hashicorp.com/terraform-ls/0.38.1/terraform-ls_0.38.1_linux_amd64.zip"
 
 [[tools.terragrunt]]
-version = "1.2.1"
+version = "1.2.4"
 backend = "aqua:gruntwork-io/terragrunt"
-specifiers = ["1.2.1"]
+specifiers = ["1.2.4"]
 
 [tools.terragrunt."platforms.linux-x64"]
-checksum = "sha256:08c8844cc69e4f03451ebb8f347cb57d9bd6b8db7b16e437ae5ec6f001228ef9"
-url = "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.1/terragrunt_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/gruntwork-io/terragrunt/releases/assets/670001904"
+checksum = "sha256:a1dcd0977c1553f4f9de047f51b9d48e45d618a9aa2505ef68afd161dc744f5f"
+url = "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/gruntwork-io/terragrunt/releases/assets/827257667"
 
 [[tools.tflint]]
 version = "0.65.0"

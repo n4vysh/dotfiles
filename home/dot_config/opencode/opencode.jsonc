@@ -630,6 +630,12 @@
   "mcp": {
     "servers": {
       "terraform": { "disabled": false, "type": "local", "command": ["terraform-mcp-server"] },
+      "terragrunt": {
+        "disabled": false,
+        "type": "local",
+        "command": ["terragrunt", "mcp", "--allow=docs"],
+        "environment": { "TG_EXPERIMENT": "mcp-command" }
+      },
       // NOTE: github-mcp-server not support Dynamic Client Registration
       //       https://github.com/github/github-mcp-server/issues/1396#issuecomment-3895920244
       "github": {
