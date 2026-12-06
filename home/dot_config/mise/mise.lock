@@ -932,10 +932,10 @@ uv = { path = "locks/pypi-litellm/1.88.0~b88a16cb", digest = "sha256:1a96cda92bc
 extras = "proxy,extra_proxy"
 
 [[tools."pypi:markitdown"]]
-version = "0.1.5"
+version = "0.1.9"
 backend = "pypi:markitdown"
-specifiers = ["0.1.5"]
-uv = { path = "locks/pypi-markitdown/0.1.5~7346be43", digest = "sha256:6596bceb889067611aab6b032362b03385bd2f756d894cf73cfe919e2f1b9c96" }
+specifiers = ["0.1.9"]
+uv = { path = "locks/pypi-markitdown/0.1.9~7346be43", digest = "sha256:21191d465b49e14c7e112046a694605a3a3e05cdf80c4f3dd3d912baeb197555" }
 
 [tools."pypi:markitdown".options]
 extras = "all"
