@@ -34,6 +34,7 @@
     user:
       base: &systemd_user_base_services
         - docker.socket
+        - systemd-tmpfiles-setup.service
       desktop: &systemd_user_desktop_services
         - espanso.service
         - hypridle.service

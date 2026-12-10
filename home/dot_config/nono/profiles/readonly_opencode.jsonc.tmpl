@@ -15,6 +15,7 @@
     "mise",
     // runtime
     "go",
+    "wasmer",
     // dotfiles
     "chezmoi",
     // ai agents
@@ -41,10 +42,14 @@
     "kubernetes-mcp-server",
     "grafana-mcp-server"
   ],
+  "filesystem": {
+    "allow": ["$XDG_RUNTIME_DIR/nono/zsh-tmp"]
+  },
   "environment": {
     "set_vars": {
       "AWS_CONFIG_FILE": "$HOME/.aws/configs/opencode.ini",
-      "KUBECONFIG": "$HOME/.kube/configs/opencode.yaml"
+      "KUBECONFIG": "$HOME/.kube/configs/opencode.yaml",
+      "TMPPREFIX": "$XDG_RUNTIME_DIR/nono/zsh-tmp/zsh"
     }
   },
   "command_policies": {

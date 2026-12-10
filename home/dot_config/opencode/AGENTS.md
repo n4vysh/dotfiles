@@ -92,6 +92,30 @@ Exceptions:
     - Use a block for each tool call in that message.
     - For example, use a separate Task call for each agent.
 
+### Scripts
+
+- Use Wasmer for Python and Bash scripts that do not need networking.
+- Keep the `--net` rule unchanged.
+
+```sh
+# inline
+wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- -c 'print(1 + 2)'
+wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -c 'echo hello'
+
+# heredoc
+wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- - <<'PY'
+print(1 + 2)
+PY
+wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s <<'BASH'
+echo hello
+BASH
+
+# files via stdin
+wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- - < ./script.py
+wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s < ./script.sh
+wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s < ./script.bash
+```
+
 ## Japanese rules
 
 ### Word choice: 言葉選び

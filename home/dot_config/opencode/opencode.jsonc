@@ -303,6 +303,53 @@
     { "action": "shell", "resource": "git tag --merged *", "effect": "allow" },
     { "action": "shell", "resource": "git tag --no-merged *", "effect": "allow" },
     { "action": "shell", "resource": "git tag --points-at *", "effect": "allow" },
+    // shell: scripts with wasmer
+    { "action": "shell", "resource": "wasmer *", "effect": "deny" },
+    {
+      "action": "shell",
+      "resource": "wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- -",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- - <<'PY'\n*\nPY",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- - < ./*.py",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run python/python --net=ipv4:deny=0.0.0.0/0:0-65535 -- -c *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s <<'BASH'\n*\nBASH",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s < ./*.sh",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -s < ./*.bash",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "wasmer run wasmer/bash --net=ipv4:deny=0.0.0.0/0:0-65535 -- -c *",
+      "effect": "allow"
+    },
     // shell: Formatter & Linter
     { "action": "shell", "resource": "check-merge-conflict *", "effect": "allow" },
     { "action": "shell", "resource": "check-case-conflict *", "effect": "allow" },
