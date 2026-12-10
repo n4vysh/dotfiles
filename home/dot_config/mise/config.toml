@@ -160,8 +160,8 @@ codex completion zsh >~/.zshrc.d/site-functions/_codex
 nono = { version = "0.83.0", postinstall = '''
 nono completion zsh >~/.zshrc.d/site-functions/_nono
 nono pull nolabs-ai/opencode@0.4.2
-nono pull nolabs-ai/claude@0.1.4
-nono pull nolabs-ai/codex@0.2.3
+nono pull nolabs-ai/claude@0.1.5
+nono pull nolabs-ai/codex@0.2.4
 nono pull nolabs-ai/pi@0.2.2
 nono profile schema \
   --output "$XDG_DATA_HOME/chezmoi/home/dot_config/nono/nono-profile.schema.json"
