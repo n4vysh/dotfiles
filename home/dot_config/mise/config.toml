@@ -157,7 +157,7 @@ claude-code = "2.1.308"
 codex = { version = "0.164.0", postinstall = '''
 codex completion zsh >~/.zshrc.d/site-functions/_codex
 ''' }
-nono = { version = "0.81.0", postinstall = '''
+nono = { version = "0.83.0", postinstall = '''
 nono completion zsh >~/.zshrc.d/site-functions/_nono
 nono pull nolabs-ai/opencode@0.4.2
 nono pull nolabs-ai/claude@0.1.4
