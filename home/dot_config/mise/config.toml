@@ -21,12 +21,7 @@ kubectl = "kubecolor"
 assume = ". assume"
 
 [env]
-_.path = { tools = true, path = [
-  "~/.krew/bin",
-  "{{env.XDG_DATA_HOME}}/pnpm",
-  # for nono sandbox
-  "{{ tools['opencode'].path }}/node_modules/@opencode/cli/bin",
-] }
+_.path = { tools = true, path = ["~/.krew/bin", "{{env.XDG_DATA_HOME}}/pnpm"] }
 BATS_LIB_PATH = "{{env.HOME}}/.local/share/bats"
 
 # czg
