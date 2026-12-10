@@ -1,6 +1,0 @@
-{
-  "$schema": "../nono-profile.schema.json",
-  "groups": {
-    "include": ["go_runtime", "go_runtime_linux"]
-  }
-}
