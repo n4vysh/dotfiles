@@ -93,7 +93,7 @@ shfmt = "3.13.1"
 "aqua:anordal/shellharden" = "4.3.2"
 shellcheck = "0.11.0"
 wasmer = { version = "7.6.0", postinstall = '''
-mkdir -p "${WASMER_CACHE_DIR:-${WASMER_DIR:-$HOME/.wasmer}/cache}"
+mkdir -p "$HOME/.wasmer/cache"
 ''' }
 
 # Lua
