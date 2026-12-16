@@ -139,7 +139,7 @@ oxipng = "10.2.0"
 "aqua:knqyf263/pet" = "1.0.1"
 
 # AI
-opencode = { version = "2.4.5", postinstall = '''
+opencode = { version = "2.5.1", postinstall = '''
 opencode --completions zsh >~/.zshrc.d/site-functions/_opencode
 mkdir -p "$HOME/.config/opencode"
 (
@@ -197,7 +197,7 @@ awsdac-mcp-server = { version = "0.24", matching_regex = "^awsdac-mcp-server-v" 
 # app
 ## frontend
 ### TS
-node = "24.22.1"
+node = "26.15.0"
 aube = "2.8.1"
 pnpm = { version = "11.28.7", postinstall = '''
 pnpm completion zsh >~/.zshrc.d/site-functions/_pnpm

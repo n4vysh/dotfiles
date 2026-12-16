@@ -765,13 +765,13 @@ backend = "npm:@antfu/ni"
 specifiers = ["28.0.0"]
 
 [[tools.node]]
-version = "24.22.1"
+version = "26.15.0"
 backend = "core:node"
-specifiers = ["24.22.1"]
+specifiers = ["26.15.0"]
 
 [tools.node."platforms.linux-x64"]
-checksum = "sha256:eb6728e77c576a35162c122c45ccadf224d89ff00abc8dae46cc2897c6002d7c"
-url = "https://nodejs.org/dist/v24.22.1/node-v24.22.1-linux-x64.tar.gz"
+checksum = "sha256:a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0"
+url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
 
 [[tools.nono]]
 version = "0.83.0"
@@ -898,10 +898,10 @@ backend = "npm:tokscale"
 specifiers = ["4.23.1"]
 
 [[tools.opencode]]
-version = "2.4.5"
-aube = { path = "locks/opencode/2.4.5~009061c2", digest = "sha256:ebf070cab132c572aeaea99ce815a645ec42461180261abb9c258c98c137a936" }
+version = "2.5.1"
+aube = { path = "locks/opencode/2.5.1~009061c2", digest = "sha256:cdef6311b7fdb8e470b127393d6702347b03447a48d2e999d5dee4af9aac70e6" }
 backend = "npm:@opencode/cli"
-specifiers = ["2.4.5"]
+specifiers = ["2.5.1"]
 
 [tools.opencode.options]
 allow_builds = '["@opencode/cli"]'
@@ -1217,6 +1217,16 @@ specifiers = ["3.28.1"]
 checksum = "sha256:068954ad869ebec24b8dec6ebcd1cbb1fd5f5a83e966a35baedfae8b2cdc093a"
 url = "https://github.com/vale-cli/vale/releases/download/v3.28.1/vale_3.28.1_Linux_64-bit.tar.gz"
 url_api = "https://api.github.com/repos/vale-cli/vale/releases/assets/768120835"
+
+[[tools.wasmer]]
+version = "7.6.0"
+backend = "aqua:wasmerio/wasmer"
+specifiers = ["7.6.0"]
+
+[tools.wasmer."platforms.linux-x64"]
+checksum = "sha256:82f7efcd2af16a79498d2edde4ea1b6588440c88e7ec82560feea92f6fd5c417"
+url = "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/wasmerio/wasmer/releases/assets/831752377"
 
 [[tools.worktrunk]]
 version = "0.23.2"

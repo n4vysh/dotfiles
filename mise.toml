@@ -80,7 +80,7 @@ gitleaks = "8.30.1"
 ## node
 ##   used by:
 ##     - renovate
-node = "24.22.1"
+node = "26.15.0"
 ## python + uv
 ##   used by:
 ##     - mise pypi backend
