@@ -146,20 +146,6 @@ return {
 		"kylechui/nvim-surround",
 		keys = {
 			{
-				"<C-g>z",
-				"<Plug>(nvim-surround-insert)",
-				mode = "i",
-				silent = true,
-				desc = "Add a surrounding pair around the cursor",
-			},
-			{
-				"<C-g>Z",
-				"<Plug>(nvim-surround-insert-line)",
-				mode = "i",
-				silent = true,
-				desc = "Add a surrounding pair around the cursor, on new lines",
-			},
-			{
 				"yz",
 				"<Plug>(nvim-surround-normal)",
 				silent = true,
@@ -172,30 +158,11 @@ return {
 				desc = "Add a surrounding pair around the current line",
 			},
 			{
-				"yZ",
-				"<Plug>(nvim-surround-normal-line)",
-				silent = true,
-				desc = "Add a surrounding pair around a motion, on new lines",
-			},
-			{
-				"yZZ",
-				"<Plug>(nvim-surround-normal-cur-line)",
-				silent = true,
-				desc = "Add a surrounding pair around the current line, on new lines",
-			},
-			{
 				"gz",
 				"<Plug>(nvim-surround-visual)",
 				mode = "x",
 				silent = true,
 				desc = "Add a surrounding pair around a visual selection",
-			},
-			{
-				"gZ",
-				"<Plug>(nvim-surround-visual-line)",
-				mode = "x",
-				silent = true,
-				desc = "Add a surrounding pair around a visual selection, on new lines",
 			},
 			{
 				"dz",
@@ -208,12 +175,6 @@ return {
 				"<Plug>(nvim-surround-change)",
 				silent = true,
 				desc = "Change a surrounding pair",
-			},
-			{
-				"cZ",
-				"<Plug>(nvim-surround-change-line)",
-				silent = true,
-				desc = "Change a surrounding pair, putting replacements on new lines",
 			},
 		},
 		-- HACK: change keymap to avoid conflict for leap.nvim and helix-like keymaps
