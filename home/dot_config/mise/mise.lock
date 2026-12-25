@@ -259,7 +259,10 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-linux-x64
 version = "3.3.30"
 backend = "pypi:checkov"
 specifiers = ["3.3.30"]
-uv = { path = "locks/checkov/3.3.30", digest = "sha256:b13e6a612ae88e5de48262204a1b61927ccec5a631e5543dc1274192711015d5" }
+uv = { path = "locks/checkov/3.3.30~87ba7654", digest = "sha256:1907100d08e2dd1ce4c3fbff0d5b1dc580ed3bc94f0c8e81ae2e50805e1063fc" }
+
+[tools.checkov.options]
+python = "3.14.11"
 
 [[tools.claude-code]]
 version = "2.1.308"
@@ -968,16 +971,17 @@ python = "3.13.18"
 version = "0.1.9"
 backend = "pypi:markitdown"
 specifiers = ["0.1.9"]
-uv = { path = "locks/pypi-markitdown/0.1.9~7346be43", digest = "sha256:21191d465b49e14c7e112046a694605a3a3e05cdf80c4f3dd3d912baeb197555" }
+uv = { path = "locks/pypi-markitdown/0.1.9~1c4fa56d", digest = "sha256:d0b0db5298b448d17e68580788ca4c06c61806fb7b7b541f6e0150d96d76f8d4" }
 
 [tools."pypi:markitdown".options]
 extras = "all"
+python = "3.14.11"
 
 [[tools."pypi:mcp-proxy-for-aws"]]
-version = "1.6.4"
+version = "2.0.1"
 backend = "pypi:mcp-proxy-for-aws"
-specifiers = ["1.6.4"]
-uv = { path = "locks/pypi-mcp-proxy-for-aws/1.6.4", digest = "sha256:cb88e89bd70e1873ecfa3987a22aca5226f23138bcd02a937f7ec20933b47ea4" }
+specifiers = ["2.0.1"]
+uv = { path = "locks/pypi-mcp-proxy-for-aws/2.0.1", digest = "sha256:b49d15c1e77856a2a2a4e752d71bfc9539f9eef84164ffd085cf7e914598771b" }
 
 [[tools."pypi:pre-commit-hooks"]]
 version = "6.0.0"
@@ -989,28 +993,39 @@ uv = { path = "locks/pypi-pre-commit-hooks/6.0.0", digest = "sha256:192cc83bb495
 version = "0.1.10"
 backend = "pypi:semble"
 specifiers = ["0.1.10"]
-uv = { path = "locks/pypi-semble/0.1.10", digest = "sha256:6810d699e40c0577f99bcdbf4a9f8dfff33610f9bec1e2c674875fc8a2dfafae" }
+uv = { path = "locks/pypi-semble/0.1.10", digest = "sha256:567fe2747b07509f28f3e414203f677f0c13d8a148bd99c95b93d5038d77f999" }
 
 [[tools."pypi:sqlfluff"]]
 version = "4.3.0"
 backend = "pypi:sqlfluff"
 specifiers = ["4.3.0"]
-uv = { path = "locks/pypi-sqlfluff/4.3.0", digest = "sha256:b9c16faa89b06827644f560283a5bf49aedfb9e1095e9abc4e94f4a24ffa9d78" }
+uv = { path = "locks/pypi-sqlfluff/4.3.0", digest = "sha256:b3b06d6dec467a88ae5cfa1e1dc168c24848c70809008318f9f1c540480b4d61" }
 
 [[tools."pypi:zensical"]]
 version = "0.0.57"
 backend = "pypi:zensical"
 specifiers = ["0.0.57"]
-uv = { path = "locks/pypi-zensical/0.0.57", digest = "sha256:1ab2528b765020d15d2e6364aa8c07cf593c4268b1d5dfd9563d313333b2cce3" }
+uv = { path = "locks/pypi-zensical/0.0.57", digest = "sha256:b3c4cd6835deb1a15f945fea06a1dd7edb1653c15c3109de1f61aec61c1d019e" }
 
 [[tools.python]]
-version = "3.14.10"
+version = "3.15.3"
 backend = "core:python"
-specifiers = ["3.14.10"]
+specifiers = ["3.15.3"]
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:8b24d2ebd7326059c68fabc9101526523421fc54b3a56e89e77b113111677da5"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.15.3+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+provenance = "github-attestations"
+
+[[tools.python]]
+version = "3.14.11"
+backend = "core:python"
+specifiers = ["3.14.11"]
+
+[tools.python."platforms.linux-x64"]
+checksum = "sha256:af8720bd1e0d71d84f3da6cbf0d8ac93fc1bc381e868f173c880a3f134bd0b19"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+provenance = "github-attestations"
 
 [[tools.python]]
 version = "3.13.18"
@@ -1262,7 +1277,7 @@ url_api = "https://api.github.com/repos/google/yamlfmt/releases/assets/336650203
 version = "1.38.0"
 backend = "pypi:yamllint"
 specifiers = ["1.38.0"]
-uv = { path = "locks/yamllint/1.38.0", digest = "sha256:5161bacbefe2a49a98dcfd79abe205e3756e995126b6fb604bb1c89da3b2677d" }
+uv = { path = "locks/yamllint/1.38.0", digest = "sha256:f3cbffd83fe6bda4b393d6a7d1500cda7f8da373a413d184871a663b440528a4" }
 
 [[tools.yq]]
 version = "4.53.3"
