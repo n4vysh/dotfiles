@@ -488,6 +488,15 @@ return {
 				},
 			})
 
+			vim.lsp.config("mise", {
+				init_options = {
+					formatting = false,
+					hover = false,
+					completion = false,
+				},
+			})
+			vim.lsp.enable("mise")
+
 			require("mason-lspconfig").setup({
 				ensure_installed = {
 					"astro",
