@@ -33,7 +33,7 @@ return {
 			"crk", -- kebab-case
 		},
 		config = function()
-			vim.opt.iskeyword:append({ "-" })
+			vim.opt.iskeyword:append("-")
 		end,
 	},
 	{
