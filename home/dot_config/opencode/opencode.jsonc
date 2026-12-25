@@ -788,7 +788,16 @@
         // ```sh
         // gopass insert envs/mcp-grafana/n4vysh/GRAFANA_SERVICE_ACCOUNT_TOKEN
         // ```
-        "command": ["gopass", "env", "envs/mcp-grafana/n4vysh", "mcp-grafana", "--disable-write", "-t", "stdio"],
+        "command": [
+          "gopass",
+          "env",
+          "envs/mcp-grafana/n4vysh",
+          "mcp-grafana",
+          "--disable-write",
+          "--enable-write-tools=create_folder,update_dashboard",
+          "-t",
+          "stdio"
+        ],
         "environment": { "GRAFANA_ORG_ID": "0", "GRAFANA_URL": "https://n4vysh.grafana.net" }
       }
     }
