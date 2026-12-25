@@ -194,7 +194,7 @@ claude-powerline = "1.30.1"
 awsdac-mcp-server = { version = "0.24", matching_regex = "^awsdac-mcp-server-v" }
 "aqua:containers/kubernetes-mcp-server" = "0.0.66"
 "go:github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server" = "1.2.0"
-"aqua:grafana/mcp-grafana" = "1.1.0"
+"aqua:grafana/mcp-grafana" = "2.10.0"
 "aqua:github/github-mcp-server" = "2.0.3"
 
 # app
