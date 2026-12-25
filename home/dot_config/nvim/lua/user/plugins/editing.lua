@@ -246,15 +246,6 @@ return {
 		"ThePrimeagen/refactoring.nvim",
 		keys = {
 			{
-				"<space>riv",
-				function()
-					return require("refactoring").inline_var({})
-				end,
-				mode = { "n", "x" },
-				expr = true,
-				desc = "Inline variable",
-			},
-			{
 				"<space>rv",
 				function()
 					return require("refactoring.debug").print_var({}) .. "iw"
@@ -271,33 +262,6 @@ return {
 				mode = "x",
 				expr = true,
 				desc = "Print selected variables",
-			},
-			{
-				"<space>ree",
-				function()
-					return require("refactoring").extract_func({})
-				end,
-				mode = { "n", "x" },
-				expr = true,
-				desc = "Extract function",
-			},
-			{
-				"<space>ref",
-				function()
-					return require("refactoring").extract_func_to_file({})
-				end,
-				mode = { "n", "x" },
-				expr = true,
-				desc = "Extract function to file",
-			},
-			{
-				"<space>rii",
-				function()
-					return require("refactoring").inline_func({})
-				end,
-				mode = "n",
-				expr = true,
-				desc = "Inline function",
 			},
 			{
 				"<space>rp",
@@ -319,15 +283,6 @@ return {
 				mode = "n",
 				expr = true,
 				desc = "Clean up debug prints",
-			},
-			{
-				"<space>rev",
-				function()
-					return require("refactoring").extract_var({})
-				end,
-				mode = "x",
-				expr = true,
-				desc = "Extract variable",
 			},
 		},
 		opts = {},

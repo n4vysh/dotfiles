@@ -69,8 +69,6 @@ return {
 					icon = "",
 					mode = { "n", "x" },
 				},
-				{ "<space>re", group = "extract" },
-				{ "<space>ri", group = "inline" },
 				{
 					"<space>s",
 					group = "search",
