@@ -363,7 +363,7 @@
     { "action": "shell", "resource": "yamllint *", "effect": "allow" },
     { "action": "shell", "resource": "rtk yamllint *", "effect": "allow" },
     { "action": "shell", "resource": "RTK_DISABLED=1 yamllint *", "effect": "allow" },
-    { "action": "shell", "resource": "taplo *", "effect": "allow" },
+    { "action": "shell", "resource": "tombi *", "effect": "allow" },
     { "action": "shell", "resource": "tsc *", "effect": "allow" },
     { "action": "shell", "resource": "shfmt *", "effect": "allow" },
     { "action": "shell", "resource": "shellharden *", "effect": "allow" },

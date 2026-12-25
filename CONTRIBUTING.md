@@ -34,7 +34,7 @@ mise run fmt
 | all files       | [editorconfig-checker][ec-link] / [typos][typos-link] / [ls-lint][ls-lint-link] / [gitleaks][gitleaks-link] |
 | JSON files      | [prettier][prettier-link]                                                                                   |
 | YAML files      | [yamlfmt][yamlfmt-link] / [yamllint][yamllint-link]                                                         |
-| TOML files      | [taplo][taplo-link]                                                                                         |
+| TOML files      | [tombi][tombi-link]                                                                                         |
 | Markdown files  | [rumdl][rumdl-link] / [lychee][lychee-link]                                                                 |
 | shell scripts   | [shfmt][shfmt-link] / [shellharden][shellharden-link] / [shellcheck][shellcheck-link]                       |
 | lua files       | [selene][selene-link] / [stylua][stylua-link]                                                               |
@@ -51,7 +51,7 @@ mise run fmt
 [prettier-link]: https://github.com/prettier/prettier
 [yamlfmt-link]: https://github.com/google/yamlfmt
 [yamllint-link]: https://github.com/adrienverge/yamllint
-[taplo-link]: https://github.com/tamasfe/taplo
+[tombi-link]: https://github.com/tombi-toml/tombi
 [rumdl-link]: https://github.com/rvben/rumdl
 [lychee-link]: https://github.com/lycheeverse/lychee
 [shfmt-link]: https://github.com/mvdan/sh

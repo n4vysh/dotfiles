@@ -25,7 +25,7 @@ _.path = { tools = true, path = ["~/.krew/bin", "{{env.XDG_DATA_HOME}}/pnpm"] }
 BATS_LIB_PATH = "{{env.HOME}}/.local/share/bats"
 
 # czg
-CZ_EDITOR = 'cz-editor'
+CZ_EDITOR = "cz-editor"
 # pnpm
 PNPM_HOME = "{{env.XDG_DATA_HOME}}/pnpm"
 # Go
@@ -84,8 +84,8 @@ yq shell-completion zsh >~/.zshrc.d/site-functions/_yq
 ''' }
 
 # TOML
-taplo = { version = "0.10.0", postinstall = '''
-taplo completions zsh >~/.zshrc.d/site-functions/_taplo
+tombi = { version = "1.12.2", postinstall = '''
+tombi completion zsh >~/.zshrc.d/site-functions/_tombi
 ''' }
 
 # Shell scripts
@@ -264,8 +264,6 @@ granted = "0.38.0"
 amazon-ecr-credential-helper = "0.9.1"
 
 ### session-manager-plugin
-### NOTE: taplo not support multiline inline tables of TOML 1.1
-###       https://github.com/tamasfe/taplo/issues/332
 "http-deb:session-manager-plugin".version = "1.2.835.0"
 "http-deb:session-manager-plugin".os = ["linux"]
 "http-deb:session-manager-plugin".bin_path = "usr/local/sessionmanagerplugin/bin"

@@ -85,7 +85,7 @@ pre-commit:
       glob: "**/*.toml"
       group:
         jobs:
-          - name: taplo
+          - name: tombi
             group:
               parallel: true
               jobs:
@@ -93,9 +93,9 @@ pre-commit:
                   exclude:
                     - home/dot_config/pet/config.toml
                     - home/dot_config/pet/snippet.toml
-                  run: taplo format --check {staged_files}
+                  run: tombi format --check {staged_files}
                 - name: lint
-                  run: taplo lint {staged_files}
+                  run: tombi lint {staged_files}
           - name: mise
             glob: "**/mise.toml"
             run: mise fmt -c
@@ -198,11 +198,11 @@ fmt:
       glob: "**/*.toml"
       group:
         jobs:
-          - name: taplo
+          - name: tombi
             exclude:
               - home/dot_config/pet/config.toml
               - home/dot_config/pet/snippet.toml
-            run: taplo format {all_files}
+            run: tombi format {all_files}
           - name: mise
             glob: "**/mise.toml"
             run: mise fmt

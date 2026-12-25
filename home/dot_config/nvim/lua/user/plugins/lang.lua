@@ -515,7 +515,7 @@ return {
 					"rumdl",
 					"systemd_lsp",
 					"tailwindcss",
-					"taplo",
+					"tombi",
 					"terraformls",
 					"tflint",
 					"ty",
