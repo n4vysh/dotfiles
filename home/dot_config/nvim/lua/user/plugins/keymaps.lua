@@ -43,7 +43,6 @@ return {
 				rules = false,
 			},
 			spec = {
-				{ "<space>b", group = "buffer", icon = "󰓩" },
 				{
 					"<space>c",
 					group = "command",

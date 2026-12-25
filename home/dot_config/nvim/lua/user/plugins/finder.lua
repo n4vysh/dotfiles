@@ -11,12 +11,12 @@ return {
 				desc = "Search for pickers",
 			},
 			{
-				"<space>bb",
+				"<space>sb",
 				function()
 					require("telescope.builtin").buffers()
 				end,
 				silent = true,
-				desc = "Switch buffer",
+				desc = "Search for buffer",
 			},
 			{
 				"<c-p>",
