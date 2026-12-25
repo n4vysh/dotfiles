@@ -29,8 +29,17 @@ const policy = `
 
 ### Read Operations
 
-- Allow if no confidential information is involved.
-- Deny if confidential information is involved.
+- Deny read operations that retrieve secret values.
+    - Examples
+        - secret values:
+            - API keys
+            - passwords
+            - OAuth client secrets
+        - commands:
+            - \`pass show\`
+            - \`aws configure export-credentials\`
+            - \`aws eks get-token\`
+- Allow all other read operations.
 
 ### Write Operations
 
@@ -86,7 +95,7 @@ export default Plugin.define({
     };
     const enabledSessions = new Set<string>();
     const initializedSessions = new Set<string>();
-    let nextEnabled = false;
+    let nextEnabled = true;
     let nextSince = 0;
     const activeReviews = new Set<{
       sessionID: string;
@@ -108,10 +117,14 @@ export default Plugin.define({
     ) {
       if (initializedSessions.has(sessionID)) return;
       initializedSessions.add(sessionID);
-      if (parentID || !nextEnabled || created <= nextSince) return;
+      if (parentID) return;
 
-      enabledSessions.add(sessionID);
-      nextEnabled = false;
+      if (nextEnabled || created <= nextSince) {
+        enabledSessions.add(sessionID);
+        return;
+      }
+
+      nextEnabled = true;
       await registration.events.emit("modeChanged", {});
     }
 

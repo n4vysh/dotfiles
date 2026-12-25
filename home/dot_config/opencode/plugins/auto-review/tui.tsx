@@ -2,6 +2,8 @@ import { Plugin } from "@opencode/plugin/tui";
 import { createResource, onCleanup, Show } from "solid-js";
 import { AutoReview } from "./rpc.ts";
 
+const modeRetryDelaysMs = [0, 100, 250, 500, 1_000];
+
 export default Plugin.define({
   id: "auto-review-tui",
   setup(ctx) {
@@ -20,16 +22,29 @@ export default Plugin.define({
       const [enabled, { refetch }] = createResource(
         () => ({ sessionID: props.sessionID }),
         async (input) => {
-          try {
-            const mode = (await api.getMode(input, {
-              location: location(input.sessionID),
-            })) as {
-              enabled: boolean;
-            };
-            return mode.enabled;
-          } catch {
-            return false;
+          for (const delay of modeRetryDelaysMs) {
+            if (delay > 0) {
+              await new Promise((resolve) => setTimeout(resolve, delay));
+            }
+            try {
+              const mode = (await api.getMode(input, {
+                location: location(input.sessionID),
+              })) as {
+                enabled: boolean;
+              };
+              return mode.enabled;
+            } catch (error) {
+              if (
+                typeof error !== "object" ||
+                error === null ||
+                !("type" in error) ||
+                error.type !== "rpc.unavailable"
+              ) {
+                return false;
+              }
+            }
           }
+          return false;
         },
       );
       onCleanup(api.events.on("modeChanged", () => void refetch()));
