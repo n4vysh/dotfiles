@@ -105,11 +105,11 @@ end
 do
 	local augroup = "highlight_yank"
 	vim.api.nvim_create_augroup(augroup, { clear = true })
-	vim.api.nvim_create_autocmd("TextYankPost", {
+	vim.api.nvim_create_autocmd({ "TextYankPost", "TextPutPost" }, {
 		group = augroup,
 		pattern = "*",
 		callback = function()
-			vim.hl.on_yank({ higroup = "IncSearch", timeout = 50 })
+			vim.hl.hl_op({ higroup = "IncSearch", timeout = 50 })
 		end,
 	})
 end
