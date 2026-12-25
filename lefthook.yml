@@ -238,8 +238,8 @@ fmt:
           - name: stylua
             run: stylua {all_files}
 commit-msg:
-  commands:
-    commitlint:
+  jobs:
+    - name: commitlint
       run: commitlint --edit {1}
-    gitleaks:
+    - name: gitleaks
       run: gitleaks git --staged --verbose --redact
