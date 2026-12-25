@@ -242,4 +242,4 @@ commit-msg:
     commitlint:
       run: commitlint --edit {1}
     gitleaks:
-      run: gitleaks protect --verbose --redact --staged
+      run: gitleaks git --staged --verbose --redact
