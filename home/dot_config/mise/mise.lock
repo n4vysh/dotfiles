@@ -376,6 +376,19 @@ checksum = "sha256:dc2d864f5f4e4ddfb23ef8e2193626f5f26eee5be1e49ff2a9ba40d429839
 url = "https://github.com/docker/docker-credential-helpers/releases/download/v0.9.3/docker-credential-pass-v0.9.3.linux-amd64"
 url_api = "https://api.github.com/repos/docker/docker-credential-helpers/releases/assets/237482408"
 
+[[tools."github:kdl-org/kdl-rs"]]
+version = "6.3.3"
+backend = "github:kdl-org/kdl-rs"
+specifiers = ["6.3.3"]
+
+[tools."github:kdl-org/kdl-rs".options]
+matching = "kdl-lsp"
+
+[tools."github:kdl-org/kdl-rs"."platforms.linux-x64"]
+checksum = "sha256:59c67c863514f00d744bb5b19f5ba59262eabdaae03846f8743a824efec83650"
+url = "https://github.com/kdl-org/kdl-rs/releases/download/v6.3.3/kdl-lsp-x86_64-unknown-linux-gnu.tar.xz"
+url_api = "https://api.github.com/repos/kdl-org/kdl-rs/releases/assets/223447330"
+
 [[tools."github:zenbu-labs/terminal-browser"]]
 version = "0.13.4"
 backend = "github:zenbu-labs/terminal-browser"

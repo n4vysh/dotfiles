@@ -88,6 +88,9 @@ tombi = { version = "1.12.2", postinstall = '''
 tombi completion zsh >~/.zshrc.d/site-functions/_tombi
 ''' }
 
+# KDL
+"github:kdl-org/kdl-rs" = { version = "6.3.3", matching = "kdl-lsp" }
+
 # Shell scripts
 shfmt = "3.13.1"
 "aqua:anordal/shellharden" = "4.3.2"

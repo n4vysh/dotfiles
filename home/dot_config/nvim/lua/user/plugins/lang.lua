@@ -488,6 +488,8 @@ return {
 				},
 			})
 
+			vim.lsp.enable("kdl_lsp")
+
 			vim.lsp.config("mise", {
 				init_options = {
 					formatting = false,

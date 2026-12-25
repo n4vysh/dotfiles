@@ -61,6 +61,7 @@ return {
 				"javascript",
 				"json",
 				"jsonnet",
+				"kdl",
 				"lua",
 				"luap",
 				"make",
