@@ -10,4 +10,6 @@ alias fd='fd --hyperlink'
 alias rg='rg --hyperlink-format default'
 alias trans="rlwrap -a trans"
 
+alias opencode="HERDR_AGENT=opencode nono run --profile opencode -- opencode --standalone"
+
 source /etc/grc.zsh
