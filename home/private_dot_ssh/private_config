@@ -10,4 +10,4 @@ Host github.com
 
 Host *
   Compression yes
-  IdentityAgent ~/.1password/agent.sock
+  IdentityAgent /run/user/%i/gnupg/S.gpg-agent.ssh
