@@ -57,7 +57,7 @@ return {
 			resultsSeparatorLineChar = "━",
 			keymaps = {
 				close = { n = "q" },
-				help = { n = "<C-_>" },
+				help = { n = "<C-/>" },
 			},
 		},
 	},

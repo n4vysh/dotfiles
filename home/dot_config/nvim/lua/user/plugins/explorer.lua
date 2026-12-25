@@ -83,7 +83,7 @@ return {
 
 				-- custom mappings
 				vim.keymap.del("n", "g?", opts("Help"))
-				vim.keymap.set("n", "<C-_>", api.tree.toggle_help, opts("Help"))
+				vim.keymap.set("n", "<C-/>", api.tree.toggle_help, opts("Help"))
 				vim.keymap.del("n", "ge", opts("Copy Basename"))
 				vim.keymap.del("n", "gy", opts("Copy Absolute Path"))
 				vim.keymap.del("n", "Y", opts("Copy Relative Path"))
