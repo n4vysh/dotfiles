@@ -901,13 +901,18 @@ backend = "npm:tokscale"
 specifiers = ["4.23.1"]
 
 [[tools.opencode]]
-version = "2.5.1"
-aube = { path = "locks/opencode/2.5.1~009061c2", digest = "sha256:cdef6311b7fdb8e470b127393d6702347b03447a48d2e999d5dee4af9aac70e6" }
-backend = "npm:@opencode/cli"
-specifiers = ["2.5.1"]
+version = "2.6.7"
+backend = "github:anomalyco/opencode"
+specifiers = ["2.6.7"]
 
 [tools.opencode.options]
-allow_builds = '["@opencode/cli"]'
+version_prefix = "v"
+
+[tools.opencode."platforms.linux-x64"]
+checksum = "sha256:528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217"
+url = "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anomalyco/opencode/releases/assets/920878750"
+provenance = "github-attestations"
 
 [[tools.oxipng]]
 version = "10.2.0"

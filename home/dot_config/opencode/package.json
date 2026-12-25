@@ -1,12 +1,12 @@
 {
   "private": true,
   "dependencies": {
-    "@opencode/plugin": "2.5.1"
+    "@opencode/plugin": "2.6.7"
   },
   "devDependencies": {
-    "@opentui/core": "0.9.17",
-    "@opentui/solid": "0.9.17",
+    "@opentui/core": "0.9.19",
+    "@opentui/solid": "0.9.19",
     "@types/node": "26",
-    "solid-js": "2.0.5"
+    "solid-js": "2.0.6"
   }
 }
