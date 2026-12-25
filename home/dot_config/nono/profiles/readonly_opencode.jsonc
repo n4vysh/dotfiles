@@ -52,15 +52,6 @@
     }
   },
   "command_policies": {
-    "executable_dirs": [
-      /* opencode install root:
-        {{- $mise := joinPath .chezmoi.homeDir ".local/share/mise" }}
-        {{- $root := joinPath $mise "installs/opencode/global" }}
-        {{- $bin := joinPath $root "node_modules/@opencode/cli/bin" }}
-        {{- printf " %s " $root -}}
-      */
-      "{{ $bin }}"
-    ],
     "session_export_env": ["AWS_CONFIG_FILE", "KUBECONFIG"],
     "commands": {
       "aws": {
