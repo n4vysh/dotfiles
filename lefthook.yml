@@ -91,6 +91,7 @@ pre-commit:
               jobs:
                 - name: format
                   exclude:
+                    - .mise/locks/**
                     - home/dot_config/pet/config.toml
                     - home/dot_config/pet/snippet.toml
                   run: tombi format --check {staged_files}
@@ -200,6 +201,7 @@ fmt:
         jobs:
           - name: tombi
             exclude:
+              - .mise/locks/**
               - home/dot_config/pet/config.toml
               - home/dot_config/pet/snippet.toml
             run: tombi format {all_files}
