@@ -182,7 +182,10 @@ apm = "0.34.0"
 "pypi:semble" = "0.1.10"
 "pypi:markitdown" = { version = "0.1.9", extras = "all" }
 "npm:defuddle" = "0.18.1"
-"pypi:litellm" = { version = "1.110.2", extras = "proxy,extra_proxy" }
+# NOTE: pin python 3.13 to avoid slow startup
+# https://github.com/BerriAI/litellm/issues/51458
+# https://github.com/BerriAI/litellm/pull/54403
+"pypi:litellm" = { version = "1.114.2", extras = "proxy,extra_proxy", python = "3.13.18" }
 claude-powerline = "1.30.1"
 ## token tracker
 "npm:tokscale" = "4.23.1"

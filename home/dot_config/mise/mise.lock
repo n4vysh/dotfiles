@@ -955,13 +955,14 @@ backend = "npm:prettier"
 specifiers = ["3.9.6"]
 
 [[tools."pypi:litellm"]]
-version = "1.110.2"
+version = "1.114.2"
 backend = "pypi:litellm"
-specifiers = ["1.110.2"]
-uv = { path = "locks/pypi-litellm/1.110.2~b88a16cb", digest = "sha256:7a112df54267271c6d5ba4c6c442767a9c142351216eb4ee975a16f5e34f73e3" }
+specifiers = ["1.114.2"]
+uv = { path = "locks/pypi-litellm/1.114.2~db32c979", digest = "sha256:1713193028a73882f52630018fd8fbcdbee8ff3d758e3918903ee3ad2198a682" }
 
 [tools."pypi:litellm".options]
 extras = "proxy,extra_proxy"
+python = "3.13.18"
 
 [[tools."pypi:markitdown"]]
 version = "0.1.9"
@@ -1010,6 +1011,15 @@ specifiers = ["3.14.10"]
 [tools.python."platforms.linux-x64"]
 checksum = "sha256:5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
 url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+
+[[tools.python]]
+version = "3.13.18"
+backend = "core:python"
+specifiers = ["3.13.18"]
+
+[tools.python."platforms.linux-x64"]
+checksum = "sha256:ff74eb4cbfedf13968cb04545b4626bbcd1c05bf976f7dbaa625cb5143ef44b7"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.rtk]]
