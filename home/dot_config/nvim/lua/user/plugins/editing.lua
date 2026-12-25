@@ -190,8 +190,7 @@ return {
 	{
 		"Wansmer/treesj",
 		keys = {
-			{ "gS", "<cmd>TSJSplit<cr>", desc = "Split node under cursor" },
-			{ "gJ", "<cmd>TSJJoin<cr>", desc = "Join node under cursor" },
+			{ "gt", "<cmd>TSJToggle<cr>", desc = "Toggle node under cursor" },
 		},
 		opts = { use_default_keymaps = false },
 		dependencies = { "nvim-treesitter" },
