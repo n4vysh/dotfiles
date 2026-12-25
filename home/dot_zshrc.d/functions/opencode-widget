@@ -1,2 +1,2 @@
-BUFFER='HERDR_AGENT=opencode nono run --profile opencode -- opencode --standalone'
+BUFFER='opencode'
 zle accept-line
