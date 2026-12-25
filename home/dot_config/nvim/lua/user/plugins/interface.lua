@@ -745,6 +745,11 @@ return {
 				buffer_close_icon = "",
 				close_icon = "",
 				separator_style = { "", "" },
+				custom_filter = function(buf_number)
+					local filetype = vim.bo[buf_number].filetype
+
+					return filetype ~= "grug-far"
+				end,
 				offsets = {
 					{
 						filetype = "NvimTree",
