@@ -23,7 +23,7 @@ return {
 	{
 		"tpope/vim-abolish",
 		keys = {
-			-- coercion only
+			-- coercion
 			"crc", -- camelCase
 			"crp", -- PascalCase
 			"crs", -- snake_case
