@@ -85,7 +85,9 @@ return {
 				"typescript",
 				"udev",
 				"vhs",
-				"vim",
+				-- NOTE: use bundled vim parser for vim-matchup
+				-- https://github.com/andymass/vim-matchup/issues/457
+				-- 'vim',
 				"vimdoc",
 				"yaml",
 				"zsh",
@@ -100,12 +102,18 @@ return {
 	},
 	{
 		"nvim-treesitter/nvim-treesitter-context",
+		-- NOTE: use bundled vim parser for vim-matchup
+		-- https://github.com/andymass/vim-matchup/issues/457
+		commit = "9606338fcfa98093a17146567ca1a7dfc06fa999",
 		opts = {},
 		dependencies = { "nvim-treesitter/nvim-treesitter" },
 	},
 	{
 		"nvim-treesitter/nvim-treesitter-textobjects",
 		branch = "main",
+		-- NOTE: use bundled vim parser for vim-matchup
+		-- https://github.com/andymass/vim-matchup/issues/457
+		commit = "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
 
 		keys = {
 			-- select
