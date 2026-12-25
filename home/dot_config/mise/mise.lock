@@ -792,10 +792,10 @@ url_api = "https://api.github.com/repos/nolabs-ai/nono/releases/assets/890448823
 provenance = "github-attestations"
 
 [[tools."npm:@commitlint/cli"]]
-version = "21.2.2"
-aube = { path = "locks/npm-commitlint-cli/21.2.2", digest = "sha256:95eec5418d25bc21882c4aac3f9101498ff15e71d3dafa69ba4102d385c362b0" }
+version = "21.3.0"
+aube = { path = "locks/npm-commitlint-cli/21.3.0", digest = "sha256:762718747a20ed31b5a9bda723fe31d8c0bd26c3f0f202c1c799adb8d2641ed4" }
 backend = "npm:@commitlint/cli"
-specifiers = ["21.2.2"]
+specifiers = ["21.3.0"]
 
 [[tools."npm:@mermaid-js/mermaid-cli"]]
 version = "11.16.0"
