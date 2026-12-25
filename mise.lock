@@ -23,16 +23,6 @@ checksum = "sha256:dac452422747999ec4919bbb8bb52992b66aae533b60022bf005669de8616
 url = "https://github.com/Kampfkarren/selene/releases/download/0.31.0/selene-0.31.0-linux.zip"
 url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/425779991"
 
-[[tools."aqua:anordal/shellharden"]]
-version = "4.3.2"
-backend = "aqua:anordal/shellharden"
-specifiers = ["4.3.2"]
-
-[tools."aqua:anordal/shellharden"."platforms.linux-x64"]
-checksum = "sha256:e81e97bc6bccff59b826d3b39328ab19b26721a236440f740ba71754531c7286"
-url = "https://github.com/anordal/shellharden/releases/download/v4.3.2/shellharden-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/anordal/shellharden/releases/assets/459690751"
-
 [[tools.bats]]
 version = "1.14.0"
 backend = "aqua:bats-core/bats-core"
@@ -179,6 +169,17 @@ specifiers = ["0.11.0"]
 checksum = "sha256:8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
 url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz"
 url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056942"
+
+[[tools.shellharden]]
+version = "4.3.2"
+backend = "aqua:anordal/shellharden"
+specifiers = ["4.3.2"]
+
+[tools.shellharden."platforms.linux-x64"]
+checksum = "sha256:e81e97bc6bccff59b826d3b39328ab19b26721a236440f740ba71754531c7286"
+checksum_source = "mise-versions"
+url = "https://github.com/anordal/shellharden/releases/download/v4.3.2/shellharden-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/anordal/shellharden/releases/assets/459690751"
 
 [[tools.shfmt]]
 version = "3.14.1"

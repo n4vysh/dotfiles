@@ -46,7 +46,7 @@ tombi = "1.12.2"
 
 # Shell scripts
 shfmt = "3.14.1"
-"aqua:anordal/shellharden" = "4.3.2"
+shellharden = "4.3.2"
 shellcheck = "0.11.0"
 
 # Lua
