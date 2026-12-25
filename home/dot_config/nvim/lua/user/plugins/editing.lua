@@ -24,18 +24,13 @@ return {
 	},
 	{
 		"tpope/vim-abolish",
-		-- NOTE: limit usage to coercion.
 		keys = {
-			"crc",
-			"crp",
-			"crm",
-			"cr_",
-			"crs",
-			"cru",
-			"crU",
-			"crk",
-			"cr-",
-			"cr.",
+			-- coercion only
+			"crc", -- camelCase
+			"crp", -- PascalCase
+			"crs", -- snake_case
+			"cru", -- SNAKE_UPPERCASE
+			"crk", -- kebab-case
 		},
 		config = function()
 			vim.opt.iskeyword:append({ "-" })
