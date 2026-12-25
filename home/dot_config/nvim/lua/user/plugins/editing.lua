@@ -244,101 +244,89 @@ return {
 	},
 	{
 		"ThePrimeagen/refactoring.nvim",
-		-- NOTE: use v1 to avoid plugin name conflict
-		-- https://github.com/ThePrimeagen/refactoring.nvim/issues/546
-		-- https://github.com/LazyVim/LazyVim/issues/7122
-		commit = "74b608dfee827c2372250519d433cc21cb083407",
 		keys = {
-			-- NOTE: normal and visual mode
 			{
 				"<space>riv",
 				function()
-					require("refactoring").refactor("Inline Variable")
+					return require("refactoring").inline_var({})
 				end,
 				mode = { "n", "x" },
-				noremap = true,
-				silent = true,
-				expr = false,
+				expr = true,
 				desc = "Inline variable",
 			},
 			{
 				"<space>rv",
 				function()
-					require("refactoring").debug.print_var({})
-				end,
-				mode = { "n", "x" },
-				desc = "Add debug print_var",
-			},
-			-- NOTE: restrict to normal mode
-			{
-				"<space>ree",
-				function()
-					require("refactoring").refactor("Extract Block")
+					return require("refactoring.debug").print_var({}) .. "iw"
 				end,
 				mode = "n",
-				silent = true,
-				desc = "Extract block",
+				expr = true,
+				desc = "Print variable under cursor",
 			},
 			{
-				"<space>ref",
+				"<space>rv",
 				function()
-					require("refactoring").refactor("Extract Block To File")
-				end,
-				mode = "n",
-				silent = true,
-				desc = "Extract block to file",
-			},
-			{
-				"<space>rii",
-				function()
-					require("refactoring").refactor("Inline Function")
-				end,
-				mode = { "n" },
-				silent = true,
-				desc = "Inline function",
-			},
-			{
-				"<space>rp",
-				function()
-					require("refactoring").debug.printf({ below = false })
-				end,
-				mode = { "n" },
-				desc = "Add debug printf",
-			},
-			{
-				"<space>rc",
-				function()
-					require("refactoring").debug.cleanup({})
-				end,
-				mode = { "n" },
-				desc = "Cleanup debug print",
-			},
-			-- NOTE: restrict to visual mode
-			{
-				"<space>ree",
-				function()
-					require("refactoring").refactor("Extract Function")
+					return require("refactoring.debug").print_var({})
 				end,
 				mode = "x",
-				silent = true,
+				expr = true,
+				desc = "Print selected variables",
+			},
+			{
+				"<space>ree",
+				function()
+					return require("refactoring").extract_func({})
+				end,
+				mode = { "n", "x" },
+				expr = true,
 				desc = "Extract function",
 			},
 			{
 				"<space>ref",
 				function()
-					require("refactoring").refactor("Extract Function To File")
+					return require("refactoring").extract_func_to_file({})
 				end,
-				mode = "x",
-				silent = true,
+				mode = { "n", "x" },
+				expr = true,
 				desc = "Extract function to file",
+			},
+			{
+				"<space>rii",
+				function()
+					return require("refactoring").inline_func({})
+				end,
+				mode = "n",
+				expr = true,
+				desc = "Inline function",
+			},
+			{
+				"<space>rp",
+				function()
+					return require("refactoring.debug").print_loc({
+						output_location = "above",
+					})
+				end,
+				mode = "n",
+				expr = true,
+				desc = "Print debug location",
+			},
+			{
+				"<space>rc",
+				function()
+					local debug = require("refactoring.debug")
+					return "gg" .. debug.cleanup({ restore_view = true }) .. "G"
+				end,
+				mode = "n",
+				expr = true,
+				desc = "Clean up debug prints",
 			},
 			{
 				"<space>rev",
 				function()
-					require("refactoring").refactor("Extract Variable")
+					return require("refactoring").extract_var({})
 				end,
 				mode = "x",
-				silent = true,
+				expr = true,
 				desc = "Extract variable",
 			},
 		},

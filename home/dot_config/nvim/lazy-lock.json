@@ -76,7 +76,7 @@
   "popup.nvim": { "branch": "master", "commit": "b7404d35d5d3548a82149238289fa71f7f6de4ac" },
   "promise-async": { "branch": "main", "commit": "a1502a8d33b06cf27aa8d5b4abd4491fad7e2450" },
   "rainbow-delimiters.nvim": { "branch": "master", "commit": "65734f76783705255d9ede8a6e4692e1572801a5" },
-  "refactoring.nvim": { "branch": "master", "commit": "74b608dfee827c2372250519d433cc21cb083407" },
+  "refactoring.nvim": { "branch": "master", "commit": "6eb1eaf0401a3c51a906a78f546aac4a41378b4c" },
   "scope.nvim": { "branch": "main", "commit": "d7b7e315975dee119248b818ed6785180b27c1f0" },
   "smart-splits.nvim": { "branch": "master", "commit": "3dac2b045fa6c7decd9ce0403df58eeb99397be0" },
   "smear-cursor.nvim": { "branch": "main", "commit": "ddd99b36308bcbe67c507e388423d779107f2bd5" },
