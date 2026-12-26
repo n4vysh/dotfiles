@@ -21,6 +21,9 @@ package_manager = "aube"
 [env]
 BATS_LIB_PATH = "{{config_root}}/test/helper"
 
+[shell_alias]
+zizmor = 'GH_TOKEN="$(gh auth token)" zizmor'
+
 [tools]
 chezmoi = "2.72.2"
 
