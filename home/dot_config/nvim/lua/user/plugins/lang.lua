@@ -453,6 +453,12 @@ return {
 			})
 			vim.lsp.enable("mise")
 
+			vim.lsp.config("terraformls", {
+				on_init = function(client)
+					client.server_capabilities.codeLensProvider = nil
+				end,
+			})
+
 			require("mason-lspconfig").setup({
 				ensure_installed = {
 					"astro",
