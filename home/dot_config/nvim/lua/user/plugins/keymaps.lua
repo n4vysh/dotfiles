@@ -21,6 +21,15 @@ return {
 	{
 		"folke/which-key.nvim",
 		event = { "VeryLazy" },
+		keys = {
+			{
+				"<C-/>",
+				function()
+					require("which-key").show({ keys = " " })
+				end,
+				desc = "Show keymap of space bar",
+			},
+		},
 		opts = {
 			preset = "helix",
 			plugins = {
