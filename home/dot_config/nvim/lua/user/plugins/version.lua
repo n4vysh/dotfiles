@@ -69,7 +69,7 @@ return {
 					})
 				end,
 				silent = true,
-				desc = "Open link in browser",
+				desc = "Open link",
 			},
 			{
 				"<space>vo",

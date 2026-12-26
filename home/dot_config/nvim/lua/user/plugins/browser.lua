@@ -24,7 +24,7 @@ return {
 				"<space>su",
 				"<cmd>UrlView buffer<cr>",
 				silent = true,
-				desc = "Search for URLs",
+				desc = "Search URLs",
 			},
 			{ "[u" },
 			{ "]u" },

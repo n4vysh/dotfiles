@@ -7,7 +7,7 @@ return {
 				function()
 					require("notify").dismiss()
 				end,
-				desc = "Dismiss notifications",
+				desc = "Dismiss notice",
 			},
 		},
 		opts = {
@@ -477,8 +477,8 @@ return {
 						},
 						{
 							icon = " ",
-							key = "h",
-							desc = "History",
+							key = "r",
+							desc = "Recent files",
 							action = ":lua require('user.utils.finder').recent_files()",
 						},
 						{
@@ -486,12 +486,6 @@ return {
 							key = "l",
 							desc = "Open last session",
 							section = "session",
-						},
-						{
-							icon = " ",
-							key = "c",
-							desc = "Configuration",
-							action = ":lua require('user.utils.finder').edit_config()",
 						},
 						{
 							icon = " ",
@@ -816,7 +810,7 @@ return {
 				"<space>nn",
 				"<cmd>Noice pick<cr>",
 				silent = true,
-				desc = "View notification history",
+				desc = "View notice",
 			},
 		},
 		init = function()

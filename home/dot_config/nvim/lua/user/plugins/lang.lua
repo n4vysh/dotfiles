@@ -8,7 +8,7 @@ return {
 				"<Space>pt",
 				vim.cmd.Mason,
 				silent = true,
-				desc = "Open UI for tools",
+				desc = "Open tools UI",
 			},
 		},
 		opts = {

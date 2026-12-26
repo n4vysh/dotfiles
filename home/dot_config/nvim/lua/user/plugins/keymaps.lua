@@ -71,7 +71,7 @@ return {
 					mode = { "n", "x" },
 				},
 				{ "<space>m", group = "mark", icon = "" },
-				{ "<space>n", group = "notify", icon = "" },
+				{ "<space>n", group = "notice", icon = "" },
 				{ "<space>p", group = "package", icon = "" },
 				{
 					"<space>r",

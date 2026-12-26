@@ -67,7 +67,7 @@ return {
 					require("coverage").load(true)
 				end,
 				silent = true,
-				desc = "Load coverage and show signs",
+				desc = "Load coverage signs",
 			},
 			{
 				"<space>tcs",
@@ -91,7 +91,7 @@ return {
 					require("neotest").run.run(vim.fn.expand("%"))
 				end,
 				silent = true,
-				desc = "Run test in current buffer",
+				desc = "Run test",
 			},
 			{
 				"<space>to",

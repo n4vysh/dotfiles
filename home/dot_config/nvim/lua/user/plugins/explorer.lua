@@ -136,7 +136,7 @@ return {
 				"<space>fm",
 				mode = { "n", "v" },
 				"<cmd>Yazi<cr>",
-				desc = "Open yazi at the current file",
+				desc = "Toggle file manager",
 			},
 		},
 		---@type YaziConfig | {}

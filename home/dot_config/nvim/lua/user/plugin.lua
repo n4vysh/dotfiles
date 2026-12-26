@@ -32,7 +32,7 @@ local lazy = require("lazy")
 
 vim.keymap.set("n", "<Space>pp", vim.cmd.Lazy, {
 	silent = true,
-	desc = "Open UI for plugins",
+	desc = "Open plugins UI",
 })
 
 lazy.setup({

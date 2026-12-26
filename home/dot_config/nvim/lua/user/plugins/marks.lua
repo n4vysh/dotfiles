@@ -9,7 +9,7 @@ return {
 					harpoon:list():add()
 				end,
 				silent = true,
-				desc = "Add file to mark per project",
+				desc = "Add mark",
 			},
 			{
 				"<Space>ml",
@@ -22,7 +22,7 @@ return {
 					harpoon.ui:toggle_quick_menu(harpoon:list())
 				end,
 				silent = true,
-				desc = "List marks of project",
+				desc = "List marks",
 			},
 			{
 				"<space>mm",
@@ -48,7 +48,7 @@ return {
 					toggle_telescope(harpoon:list())
 				end,
 				silent = true,
-				desc = "Search for marks with fuzzy finder",
+				desc = "Search marks",
 			},
 		},
 		opts = {

@@ -204,7 +204,7 @@ return {
 				end,
 				mode = "n",
 				expr = true,
-				desc = "Print variable under cursor",
+				desc = "Print variable",
 			},
 			{
 				"<space>rv",
@@ -234,7 +234,7 @@ return {
 				end,
 				mode = "n",
 				expr = true,
-				desc = "Clean up debug prints",
+				desc = "Clear debug prints",
 			},
 		},
 		opts = {},

@@ -8,17 +8,7 @@ return {
 					require("dap").toggle_breakpoint()
 				end,
 				silent = true,
-				desc = "Toggle breakpoint for debugger",
-			},
-			{
-				"<space>dB",
-				function()
-					require("dap").set_breakpoint(
-						vim.fn.input("Breakpoint condition: ")
-					)
-				end,
-				silent = true,
-				desc = "Set breakpoint condition for debugger",
+				desc = "Toggle breakpoint",
 			},
 			{
 				"<space>dd",
@@ -26,7 +16,7 @@ return {
 					require("dapui").toggle()
 				end,
 				silent = true,
-				desc = "Toggle UI for debugger",
+				desc = "Toggle debug UI",
 			},
 			{
 				"<space>dc",
@@ -34,15 +24,7 @@ return {
 					require("dap").continue()
 				end,
 				silent = true,
-				desc = "Continue execution for debugger",
-			},
-			{
-				"<space>dC",
-				function()
-					require("dap").run_to_cursor()
-				end,
-				silent = true,
-				desc = "Run to cursor with debugger",
+				desc = "Continue debug",
 			},
 			{
 				"<space>de",
@@ -53,14 +35,7 @@ return {
 					)
 				end,
 				silent = true,
-				desc = "Evaluate expression with debugger",
-			},
-			{
-				"<space>dg",
-				function()
-					require("dap").goto_()
-				end,
-				desc = "Go to line (No Execute) for debugger",
+				desc = "Evaluate expression",
 			},
 			{
 				"<space>di",
@@ -68,7 +43,7 @@ return {
 					require("dap").step_into()
 				end,
 				silent = true,
-				desc = "Step into with debugger",
+				desc = "Step into",
 			},
 			{
 				"<space>do",
@@ -76,7 +51,7 @@ return {
 					require("dap").step_over()
 				end,
 				silent = true,
-				desc = "Step over with debugger",
+				desc = "Step over",
 			},
 			{
 				"<space>dO",
@@ -84,7 +59,7 @@ return {
 					require("dap").step_out()
 				end,
 				silent = true,
-				desc = "Step out with debugger",
+				desc = "Step out",
 			},
 			{
 				"<space>dh",
@@ -92,31 +67,7 @@ return {
 					require("nvim-dap-virtual-text").toggle()
 				end,
 				silent = true,
-				desc = "Show hint with debugger",
-			},
-			{
-				"<space>dj",
-				function()
-					require("dap").down()
-				end,
-				silent = true,
-				desc = "Go down in current stacktrace without stepping",
-			},
-			{
-				"<space>dk",
-				function()
-					require("dap").up()
-				end,
-				silent = true,
-				desc = "Go up in current stacktrace without stepping",
-			},
-			{
-				"<space>dl",
-				function()
-					require("dap").run_last()
-				end,
-				silent = true,
-				desc = "Re-run last session with debugger",
+				desc = "Show debug hint",
 			},
 			{
 				"<space>dp",
@@ -124,15 +75,7 @@ return {
 					require("dap").pause()
 				end,
 				silent = true,
-				desc = "Pause with debugger",
-			},
-			{
-				"<space>dr",
-				function()
-					require("dap").repl.toggle()
-				end,
-				silent = true,
-				desc = "Toggle REPL only for debugger",
+				desc = "Pause debug session",
 			},
 			{
 				"<space>ds",
@@ -143,7 +86,7 @@ return {
 					)
 				end,
 				silent = true,
-				desc = "Show scopes with debugger",
+				desc = "Show debug scopes",
 			},
 			{
 				"<space>dt",
@@ -151,15 +94,7 @@ return {
 					require("dap").terminate()
 				end,
 				silent = true,
-				desc = "Terminate session for debugger",
-			},
-			{
-				"<space>dw",
-				function()
-					require("dapui").elements.watches.add()
-				end,
-				silent = true,
-				desc = "Add watch expression with debugger",
+				desc = "Terminate debug session",
 			},
 		},
 		opts = {
