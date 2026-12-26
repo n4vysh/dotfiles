@@ -43,4 +43,6 @@ jobs:
           version: "2026.9.12"
           bootstrap: true
       - name: Run lefthook
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: lefthook run pre-commit --all-files
