@@ -57,7 +57,6 @@ return {
 					icon = "󰈔",
 					mode = { "n", "x" },
 				},
-				{ "<space>l", group = "lang", icon = "" },
 				{ "<space>m", group = "mark", icon = "" },
 				{ "<space>n", group = "notify", icon = "" },
 				{ "<space>p", group = "package", icon = "" },

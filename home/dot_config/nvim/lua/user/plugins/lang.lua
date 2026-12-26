@@ -21,52 +21,6 @@ return {
 	{
 		"neovim/nvim-lspconfig",
 		event = { "BufReadPost", "BufAdd", "BufNewFile" },
-		keys = {
-			{
-				"<space>li",
-				function()
-					vim.ui.select(
-						{ "normal lang server", "null lang server" },
-						{
-							prompt = "lang server information",
-						},
-						function(choice)
-							if choice == nil then
-								do
-								end
-							elseif choice == "normal lang server" then
-								vim.cmd.checkhealth("vim.lsp")
-							else
-								vim.cmd.NullLsInfo()
-							end
-						end
-					)
-				end,
-				desc = "Show lang server information",
-			},
-			{
-				"<space>ll",
-				function()
-					vim.ui.select(
-						{ "normal lang server", "null lang server" },
-						{
-							prompt = "lang server log",
-						},
-						function(choice)
-							if choice == nil then
-								do
-								end
-							elseif choice == "normal lang server" then
-								vim.cmd.LspLog()
-							else
-								vim.cmd.NullLsLog()
-							end
-						end
-					)
-				end,
-				desc = "Show lang server log",
-			},
-		},
 		config = function()
 			vim.api.nvim_create_autocmd("LspAttach", {
 				group = vim.api.nvim_create_augroup("UserLspConfig", {}),
