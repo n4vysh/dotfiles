@@ -47,6 +47,7 @@ return {
 			},
 			triggers = {
 				{ " ", mode = { "n", "x" } },
+				{ "cr", mode = { "n", "x" } },
 			},
 			icons = {
 				rules = false,
@@ -90,6 +91,7 @@ return {
 					mode = { "n", "x" },
 				},
 				{ "<space>y", group = "yank", icon = "" },
+				{ "cr", group = "coerce", icon = "" },
 			},
 		},
 	},

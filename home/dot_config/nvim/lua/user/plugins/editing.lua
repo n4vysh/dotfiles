@@ -23,12 +23,11 @@ return {
 	{
 		"tpope/vim-abolish",
 		keys = {
-			-- coercion
-			"crc", -- camelCase
-			"crp", -- PascalCase
-			"crs", -- snake_case
-			"cru", -- SNAKE_UPPERCASE
-			"crk", -- kebab-case
+			{ "crc", desc = "Coerce camelCase" },
+			{ "crp", desc = "Coerce PascalCase" },
+			{ "crs", desc = "Coerce snake_case" },
+			{ "cru", desc = "Coerce SNAKE_UPPERCASE" },
+			{ "crk", desc = "Coerce kebab-case" },
 		},
 		config = function()
 			vim.opt.iskeyword:append("-")
