@@ -1,8 +1,0 @@
-{
-  "README.md": {
-    "type": "doc"
-  },
-  "docs/*.md": {
-    "type": "doc"
-  }
-}

@@ -60,7 +60,6 @@ return {
 					mode = { "n", "x" },
 				},
 				{ "<space>d", group = "debug", icon = "󰃤" },
-				{ "<space>e", group = "edit", icon = "" },
 				{
 					"<space>f",
 					group = "file",
