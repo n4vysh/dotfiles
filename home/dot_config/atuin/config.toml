@@ -17,7 +17,7 @@ scroll_exits = false
 exit_past_line_start = false
 accept_past_line_end = false
 # HACK: disable prefix key
-prefix = '['
+prefix = "["
 
 [sync]
 records = false
