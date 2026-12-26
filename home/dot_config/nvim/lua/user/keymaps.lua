@@ -25,6 +25,23 @@ vim.keymap.set("n", "<C-k>", ":", {
 	desc = "Open command mode",
 })
 
+-- indent for nvim 0.13+
+vim.keymap.set("x", ">", function()
+	return "<Esc>gv" .. vim.v.count1 .. ">"
+end, {
+	expr = true,
+	silent = true,
+	desc = "shift lines rightwards",
+})
+
+vim.keymap.set("x", "<", function()
+	return "<Esc>gv" .. vim.v.count1 .. "<"
+end, {
+	expr = true,
+	silent = true,
+	desc = "shift lines leftwards",
+})
+
 vim.keymap.set("v", "<Tab>", ">", {
 	silent = true,
 	desc = "shift lines rightwards",
