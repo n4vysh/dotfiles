@@ -52,6 +52,10 @@ return {
 			icons = {
 				rules = false,
 			},
+			---@type wk.Win.opts
+			win = {
+				border = "single",
+			},
 			spec = {
 				{
 					"<space>c",
