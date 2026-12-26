@@ -94,7 +94,7 @@ Exceptions:
 
 ### Scripts
 
-- Use Wasmer for Python and Bash scripts that do not need networking.
+- Use Wasmer for Python and Bash scripts that don't need networking.
 - Keep the `--net` rule unchanged.
 
 ```sh
