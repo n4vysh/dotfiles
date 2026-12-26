@@ -55,7 +55,7 @@ return {
 			spec = {
 				{
 					"<space>c",
-					group = "command",
+					group = "cmdline",
 					icon = "",
 					mode = { "n", "x" },
 				},
