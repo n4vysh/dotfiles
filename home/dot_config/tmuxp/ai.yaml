@@ -58,6 +58,11 @@ windows:
                       # for git-czg
                       # https://github.com/BerriAI/litellm/issues/15070
                       - top_p
+                - model_name: gpt-6.2-sol-claude-compatible
+                  model_info:
+                    display_name: GPT 6.2 Sol
+                  litellm_params:
+                    model: chatgpt/gpt-6.2-sol
               EOF
           # yamllint disable rule:line-length
           - cmd: |

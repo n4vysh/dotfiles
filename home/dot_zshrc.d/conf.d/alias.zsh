@@ -9,5 +9,6 @@ alias rg='rg --hyperlink-format default'
 alias trans="rlwrap -a trans"
 
 alias opencode="HERDR_AGENT=opencode nono run --profile opencode -- opencode --standalone"
+alias claude="gopass env envs/claude-code claude"
 
 source /etc/grc.zsh
