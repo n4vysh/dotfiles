@@ -883,6 +883,14 @@ return {
 		opts = {
 			bar = {
 				enable = function(buf, win, _)
+					buf = vim._resolve_bufnr(buf)
+					if
+						not vim.api.nvim_buf_is_valid(buf)
+						or not vim.api.nvim_win_is_valid(win)
+					then
+						return false
+					end
+
 					if
 						not vim.api.nvim_buf_is_valid(buf)
 						or not vim.api.nvim_win_is_valid(win)
@@ -901,7 +909,8 @@ return {
 						return false
 					end
 
-					return vim.bo[buf].ft == "markdown"
+					return vim.bo[buf].bt == "terminal"
+						or vim.bo[buf].ft == "markdown"
 						or pcall(vim.treesitter.get_parser, buf)
 						or not vim.tbl_isempty(vim.lsp.get_clients({
 							bufnr = buf,
