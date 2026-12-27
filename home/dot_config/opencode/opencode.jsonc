@@ -751,7 +751,11 @@
           "AWS_CONFIG_FILE": "{env:HOME}/.aws/configs/opencode.ini",
           "AWS_MCP_PROXY_PROFILES": "n4vysh-common n4vysh-stg n4vysh-prod",
           "AWS_REGION": "ap-northeast-1"
-        }
+        },
+        // NOTE: use protocol to avoid protocol negotiation bug
+        // https://github.com/anomalyco/opencode/issues/66577
+        // https://github.com/anomalyco/opencode/pull/70483
+        "protocol": "2026-07-28"
       },
       "awsdac": { "disabled": false, "type": "local", "command": ["awsdac-mcp-server"] },
       "kubernetes": {
