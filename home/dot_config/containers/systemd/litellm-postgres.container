@@ -2,7 +2,7 @@
 Description=LiteLLM PostgreSQL
 
 [Container]
-Image=docker.io/library/postgres:16.13-alpine3.23
+Image=docker.io/library/postgres:16.13-alpine3.23@sha256:4e6e670bb069649261c9c18031f0aded7bb249a5b6664ddec29c013a89310d50
 ContainerName=litellm-db
 PublishPort=127.0.0.1:54320:5432
 Environment=POSTGRES_DB=litellm
