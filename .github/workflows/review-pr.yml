@@ -17,7 +17,7 @@ jobs:
       pull-requests: write
     steps:
       # yamllint disable-line rule:line-length
-      - uses: docker://pragent/pr-agent@sha256:b70f4a41621a838cb0dfbc199f86f595ab9cfe698ac4b19ec2b5562b05d49858 # 0.44.0-github_action
+      - uses: docker://pragent/pr-agent@sha256:efc0620032694a336ab3d66720fed59507f5098c0a403244e200b1d976538007 # 0.44.0-github_action
         env:
           OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

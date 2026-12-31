@@ -6,9 +6,9 @@ jobs:
     permissions:
       contents: read
     container:
-      image: archlinux:base-20260802.0.566770
+      image: archlinux:base-20260802.0.566770@sha256:345a872f6c95e082d4b8c050af637eebb57402c6e2177b411c3acf7df84eb33b
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
       - name: Generate keyring and download database file
@@ -30,7 +30,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
       - uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c # v4.3.0
@@ -40,7 +40,7 @@ jobs:
           CXXFLAGS: "-include immintrin.h"
         with:
           # renovate: datasource=github-releases depName=jdx/mise
-          version: "2026.9.12"
+          version: "2026.12.23"
           bootstrap: true
       - name: Run lefthook
         env:
