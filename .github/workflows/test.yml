@@ -40,7 +40,7 @@ jobs:
           CXXFLAGS: "-include immintrin.h"
         with:
           # renovate: datasource=github-releases depName=jdx/mise
-          version: "2026.9.12"
+          version: "2026.12.23"
           bootstrap: true
       - name: Run lefthook
         env:
