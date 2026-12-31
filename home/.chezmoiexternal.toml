@@ -8,7 +8,7 @@ exclude = ["*/imgs", "*/README.md"]
 [".local/bin/grimblast"]
 type = "file"
 # renovate: depName=hyprwm/contrib branch=main
-url = "https://raw.githubusercontent.com/hyprwm/contrib/3dcbce715ae8b93107fa8632db15bf976862a573/grimblast/grimblast"
+url = "https://raw.githubusercontent.com/hyprwm/contrib/30a5dd3e9c99c4e79cd2df66bd903b7403fdcd37/grimblast/grimblast"
 executable = true
 
 [".local/bin/cliphist-rofi-img"]
