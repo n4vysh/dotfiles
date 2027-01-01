@@ -152,7 +152,7 @@ mkdir -p "$HOME/.config/opencode"
 ln -sfT "$HOME/.config/opencode/node_modules" \
   "$XDG_DATA_HOME/chezmoi/home/dot_config/opencode/node_modules"
 ''' }
-pi = "1.7.0"
+pi = "1.12.0"
 "npm:acpx" = "0.19.4"
 claude-code = "2.1.308"
 codex = { version = "0.180.0", postinstall = '''

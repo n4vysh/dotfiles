@@ -930,14 +930,14 @@ url = "https://github.com/oxipng/oxipng/releases/download/v10.2.0/oxipng-10.2.0-
 url_api = "https://api.github.com/repos/oxipng/oxipng/releases/assets/506927568"
 
 [[tools.pi]]
-version = "1.7.0"
+version = "1.12.0"
 backend = "aqua:earendil-works/pi"
-specifiers = ["1.7.0"]
+specifiers = ["1.12.0"]
 
 [tools.pi."platforms.linux-x64"]
-checksum = "sha256:42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243839"
+checksum = "sha256:993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966"
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/942113489"
 
 [[tools.pluto]]
 version = "5.24.0"
