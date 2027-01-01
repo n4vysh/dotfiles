@@ -155,7 +155,7 @@ ln -sfT "$HOME/.config/opencode/node_modules" \
 pi = "1.7.0"
 "npm:acpx" = "0.19.4"
 claude-code = "2.1.308"
-codex = { version = "0.164.0", postinstall = '''
+codex = { version = "0.180.0", postinstall = '''
 codex completion zsh >~/.zshrc.d/site-functions/_codex
 ''' }
 # NOTE: use 0.83.0 instead of 0.84.0 to avoid aws mcp server hang up

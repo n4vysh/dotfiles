@@ -272,14 +272,15 @@ backend = "npm:@owloops/claude-powerline"
 specifiers = ["1.30.1"]
 
 [[tools.codex]]
-version = "0.164.0"
+version = "0.180.0"
 backend = "aqua:openai/codex"
-specifiers = ["0.164.0"]
+specifiers = ["0.180.0"]
 
 [tools.codex."platforms.linux-x64"]
-checksum = "sha256:3ec55053109608d5038f7e50750f7d25f768dfd740fef071aa710e2559b63aac"
-url = "https://github.com/openai/codex/releases/download/rust-v0.164.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/667994796"
+checksum = "sha256:2cb8bcc392ab7d5a18e767bbd7350fbd88d499ada25d6ba7baaf33dc10b70cb2"
+url = "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/openai/codex/releases/assets/925097847"
+provenance = "cosign"
 
 [[tools.conftest]]
 version = "0.61.0"
