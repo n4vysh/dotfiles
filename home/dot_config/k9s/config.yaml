@@ -1,4 +1,5 @@
 k9s:
+  readOnly: true
   refreshRate: 1
   defaultView: pods
   ui:
