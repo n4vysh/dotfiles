@@ -88,5 +88,6 @@
     }
   },
   "tui": "fullscreen",
-  "theme": "dark"
+  "theme": "dark",
+  "awaySummaryEnabled": false
 }
