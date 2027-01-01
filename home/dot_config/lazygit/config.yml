@@ -10,6 +10,7 @@ keybinding:
     pushFiles: <c-p>
     createPatchOptionsMenu: P
 gui:
+  separateStagedAndUnstagedFiles: false
   nerdFontsVersion: "3"
   showCommandLog: false
   showBottomLine: false
@@ -36,10 +37,14 @@ git:
   # delta not support `git log --graph`
   # https://github.com/jesseduffield/lazygit/blob/v0.28.2/docs/Config.md#default
   # https://github.com/dandavison/delta/issues/141
-  branchLogCmd: "git log --abbrev-commit --pretty=medium {{branchName}} --"
+  branchLogs:
+    - customLogCommand: |
+        "git log --abbrev-commit --pretty=medium {{branchName}} --"
+    - {}
   overrideGpg: true
-  allBranchesLogCmds:
-    - git log --all --abbrev-commit --pretty=medium
+  allBranchesLogs:
+    - customLogCommand: git log --all --abbrev-commit --pretty=medium
+    - {}
 disableStartupPopups: false
 customCommands:
   - key: "e"
