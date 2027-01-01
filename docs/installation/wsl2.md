@@ -65,12 +65,71 @@ Deploy [remap.skl][sharpkeys-config-link] and [hotkeys.ahk][ahk-config-link]
 to remap following keys and shortcuts
 with [SharpKeys][sharpkeys-link] and [AutoHotKey][ahk-link].
 
-| Physical key   | Mapped To      | Note                        |
-| :------------- | :------------- | :-------------------------- |
-| `Super (Left)` | `F13`          |                             |
-| `Menu`         | `Super (Left)` |                             |
-| `Alt (Right)`  | `Ctrl (Right)` | `Escape` when pressed alone |
-| `Alt (Left)`   | `Alt (Left)`   |                             |
+| Physical key    | Mapped To       | Note                        |
+| :-------------- | :-------------- | :-------------------------- |
+| `Super (Left)`  | `F13`           |                             |
+| `Menu`          | `Super (Left)`  |                             |
+| `Alt (Right)`   | `Ctrl (Right)`  | `Escape` when pressed alone |
+| `Alt (Left)`    | `Alt (Left)`    | `Tab` when pressed alone    |
+| `Shift (Left)`  | `Shift (Left)`  | `(` when pressed alone      |
+| `Shift (Right)` | `Shift (Right)` | `)` when pressed alone      |
+
+| Keys                       | Description                |
+| :------------------------- | :------------------------- |
+| `Super + h`                | Focus left                 |
+| `Super + j`                | Focus down                 |
+| `Super + k`                | Focus up                   |
+| `Super + l`                | Focus right                |
+| `Super + 1`                | Focus workspace 1          |
+| `Super + 2`                | Focus workspace 2          |
+| `Super + 3`                | Focus workspace 3          |
+| `Super + 4`                | Focus workspace 4          |
+| `Super + 5`                | Focus workspace 5          |
+| `Super + 6`                | Focus workspace 6          |
+| `Super + 7`                | Focus workspace 7          |
+| `Super + 8`                | Focus workspace 8          |
+| `Super + 9`                | Focus workspace 9          |
+| `Super + 10`               | Focus workspace 10         |
+| `Super + p`                | Focus previous workspace   |
+| `Super + n`                | Focus next workspace       |
+| `Super + Shift + h`        | Move window left           |
+| `Super + Shift + j`        | Move window down           |
+| `Super + Shift + k`        | Move window up             |
+| `Super + Shift + l`        | Move window right          |
+| `Super + Shift + 1`        | Send to workspace 1        |
+| `Super + Shift + 2`        | Send to workspace 2        |
+| `Super + Shift + 3`        | Send to workspace 3        |
+| `Super + Shift + 4`        | Send to workspace 4        |
+| `Super + Shift + 5`        | Send to workspace 5        |
+| `Super + Shift + 6`        | Send to workspace 6        |
+| `Super + Shift + 7`        | Send to workspace 7        |
+| `Super + Shift + 8`        | Send to workspace 8        |
+| `Super + Shift + 9`        | Send to workspace 9        |
+| `Super + Shift + 10`       | Send to workspace 10       |
+| `Super + Shift + p`        | Send to previous workspace |
+| `Super + Shift + n`        | Send to next workspace     |
+| `Super + Enter`            | Launch terminal            |
+| `Super + q`                | Close window               |
+| `Super + f`                | Toggle fullscreen          |
+| `Super + Shift + Space`    | Toggle floating            |
+| `Super + Shift + -`        | Toggle minimized           |
+| `Super + d`                | Launch dynamic menu        |
+| `Super + ;`                | Launch clipboard history   |
+| `Super + Ctrl + l`         | Lock screen                |
+| `Super + Shift + c`        | Reload config              |
+| `Super + o` -> `b`         | Open browser               |
+| `Super + o` -> `f`         | Open file manager          |
+| `Super + o` -> `i`         | Open instant messaging     |
+| `Super + o` -> `m`         | Open resource monitor      |
+| `Super + o` -> `n`         | Open notifications         |
+| `Super + o` -> `q`         | Cancel launcher            |
+| `Super + Ctrl + s` -> `w`  | Capture screen             |
+| `Super + Ctrl + s` -> `p`  | Capture region             |
+| `Super + Ctrl + r` -> `w`  | Start recording            |
+| `Super + Ctrl + c`         | Stop recording             |
+| `Super + Shift + e` -> `e` | Log out                    |
+| `Super + Shift + e` -> `s` | Shut down                  |
+| `Super + Shift + e` -> `r` | Restart                    |
 
 [sharpkeys-config-link]: https://github.com/n4vysh/dotfiles/blob/main/extras/wsl/remap.skl
 [ahk-config-link]: https://github.com/n4vysh/dotfiles/blob/main/home/dot_glzr/glazewm/hotkeys.ahk

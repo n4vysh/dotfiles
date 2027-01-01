@@ -5,37 +5,51 @@ tags:
     - tmux
 ---
 
-# tmux
+# `tmux`
 
-Use `C-j` as the prefix.
-
-| Key table    | Keys  | Description                                            |
-| :----------- | :---- | :----------------------------------------------------- |
-| root         | `C-j` | Send `C-j`                                             |
-| root         | `v`   | Paste from clipboard                                   |
-| root         | `C-c` | Create new session                                     |
-| root         | `C-l` | Switch last window                                     |
-| root         | `L`   | Switch last session                                    |
-| root         | `C-s` | Create a new pane by vertical split                    |
-| root         | `C-v` | Create a new pane by horizontal split                  |
-| root         | `C-k` | List keybindings                                       |
-| root         | `C-m` | Show manual                                            |
-| root         | `e`   | Edit tmux configuration                               |
-| root         | `C-e` | Edit and send commands                                 |
-| root         | `C-o` | Goto open-mode table                                   |
-| open-mode    | `b`   | Create session for BGM                                 |
-| open-mode    | `c`   | Open container client in new window                    |
-| open-mode    | `d`   | Open database client in new window                     |
-| open-mode    | `C-d` | Create session to edit documents                       |
-| open-mode    | `M-d` | Create session to edit dotfiles                        |
-| open-mode    | `e`   | Open editor in new window                              |
-| open-mode    | `f`   | Open file manager in new window                        |
-| open-mode    | `m`   | Open system monitor in new window                      |
-| open-mode    | `C-m` | Open system monitor with privileged user in new window |
-| open-mode    | `p`   | Open news reader for package manager                   |
-| open-mode    | `s`   | Open new session with fuzzy finder                     |
-| open-mode    | `C-s` | Paste snippet with fuzzy finder                        |
-| open-mode    | `t`   | Open translate tool in new window                      |
-| open-mode    | `v`   | Open git client in new window                          |
-| copy-mode-vi | `C-t` | Translate selected text                                |
-| copy-mode-vi | `C-e` | Send selected path to editor                           |
+| Key table    | Keys    | Description                           |
+| :----------- | :------ | :------------------------------------ |
+| root         | `C-j`   | Prefix                                |
+| prefix       | `C-j`   | Send `C-j`                            |
+| prefix       | `v`     | Paste from clipboard                  |
+| prefix       | `C-c`   | Create new session                    |
+| prefix       | `C-l`   | Switch last session                   |
+| prefix       | `C-s`   | Create a new pane by vertical split   |
+| prefix       | `C-v`   | Create a new pane by horizontal split |
+| prefix       | `C-k`   | List key bindings                     |
+| prefix       | `Enter` | Show manual                           |
+| prefix       | `e`     | Edit tmux configuration               |
+| prefix       | `C-e`   | Edit and send commands                |
+| prefix       | `C-o`   | Goto open-mode table                  |
+| prefix       | `a`     | Switch to AI session                  |
+| prefix       | `o`     | Move pane to new window               |
+| prefix       | `C-r`   | Search back (copy mode)               |
+| prefix       | `C-a`   | Enter append mode                     |
+| open-mode    | `c`     | Open container client in new window   |
+| open-mode    | `d`     | Open database client in new window    |
+| open-mode    | `e`     | Open editor in new window             |
+| open-mode    | `f`     | Open file manager in new window       |
+| open-mode    | `m`     | Open system monitor in new window     |
+| open-mode    | `p`     | Paste gopass value                    |
+| open-mode    | `s`     | Paste pet snippet                     |
+| open-mode    | `v`     | Open git client in new window         |
+| open-mode    | `C-c`   | Open K9s                              |
+| open-mode    | `C-p`   | Toggle playback                       |
+| open-mode    | `C-v`   | Open gh-dash                          |
+| open-mode    | `w`     | Open impala                           |
+| open-mode    | `C-w`   | Open bluetui                          |
+| open-mode    | `z`     | Run `zi` in new window                |
+| copy-mode-vi | `C-t`   | Translate selected text               |
+| copy-mode-vi | `Tab`   | Open extrakto                         |
+| copy-mode-vi | `C-n`   | Next shell prompt                     |
+| copy-mode-vi | `C-p`   | Previous shell prompt                 |
+| copy-mode-vi | `gg`    | Goto start of history                 |
+| copy-mode-vi | `ge`    | Goto end of history                   |
+| copy-mode-vi | `gh`    | Goto start of line                    |
+| copy-mode-vi | `gl`    | Goto end of line                      |
+| copy-mode-vi | `gs`    | Goto first non blank character        |
+| copy-mode-vi | `mm`    | Next matching bracket                 |
+| append-mode  | `i`     | Append `tunip` output                 |
+| append-mode  | `d`     | Append `/usr/share/dirbuster/`        |
+| append-mode  | `w`     | Append `/usr/share/webshells/`        |
+| append-mode  | `C-w`   | Append `/usr/share/wordlists/`        |

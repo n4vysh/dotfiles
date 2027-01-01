@@ -74,16 +74,6 @@ vim.keymap.set({ "n", "v" }, "]s", "*", {
 	desc = "Search backward",
 })
 
-vim.keymap.set({ "i" }, "<C-r><C-r>", "<C-r>+", {
-	silent = true,
-	desc = nil,
-})
-
-vim.keymap.set({ "s" }, "<C-r><C-r>", "<C-g>p", {
-	silent = true,
-	desc = nil,
-})
-
 vim.keymap.set({ "o", "x" }, "i<space>", "iW", {
 	silent = true,
 	desc = nil,
