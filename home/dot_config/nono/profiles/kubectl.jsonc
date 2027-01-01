@@ -1,7 +1,11 @@
 {
   "$schema": "../nono-profile.schema.json",
   "extends": "aws-credential-process",
+  "environment": {
+    "set_vars": { "KUBECONFIG": "$HOME/.kube/configs/ai-agent.yaml" }
+  },
   "command_policies": {
+    "session_export_env": ["KUBECONFIG"],
     "commands": {
       "kubectl": {
         "can_use": ["aws"],
@@ -18,7 +22,8 @@
                 "$XDG_DATA_HOME/mise/installs/kubectl"
               ],
               "fs_read_file": [
-                "/etc/ca-certificates/extracted/tls-ca-bundle.pem"
+                "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.kube/configs/ai-agent.yaml"
               ],
               "environment": {
                 "allow_vars": ["HOME", "KUBECONFIG"]
@@ -59,7 +64,8 @@
                 "$XDG_DATA_HOME/mise/installs/awscli"
               ],
               "fs_read_file": [
-                "/etc/ca-certificates/extracted/tls-ca-bundle.pem"
+                "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.aws/configs/ai-agent.ini"
               ],
               "environment": {
                 "allow_vars": [

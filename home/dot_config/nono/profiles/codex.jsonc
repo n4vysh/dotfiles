@@ -1,0 +1,4 @@
+{
+  "$schema": "../nono-profile.schema.json",
+  "extends": ["nolabs-ai/codex", "ai-agent"]
+}

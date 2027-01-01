@@ -8,7 +8,25 @@ alias fd='fd --hyperlink'
 alias rg='rg --hyperlink-format default'
 alias trans="rlwrap -a trans"
 
-alias opencode="HERDR_AGENT=opencode nono run --profile opencode -- opencode --standalone"
-alias claude="gopass env envs/claude-code claude"
+alias opencode='\
+	HERDR_AGENT=opencode \
+		nono run --profile opencode --extends codex -- \
+			opencode --standalone\
+'
+alias codex='\
+	HERDR_AGENT=codex \
+		nono run --profile codex -- \
+			codex \
+				--no-daemon \
+				--sandbox danger-full-access \
+				--ask-for-approval on-request \
+				-c approvals_reviewer=\"auto_review\"\
+'
+alias claude='\
+	HERDR_AGENT=claude \
+		gopass env envs/claude-code \
+		nono run --profile claude-code -- \
+			claude\
+'
 
 source /etc/grc.zsh

@@ -1,0 +1,11 @@
+{
+  "$schema": "../nono-profile.schema.json",
+  "filesystem": {
+    "allow": ["$XDG_RUNTIME_DIR/nono/zsh-tmp"]
+  },
+  "environment": {
+    "set_vars": {
+      "TMPPREFIX": "$XDG_RUNTIME_DIR/nono/zsh-tmp/zsh"
+    }
+  }
+}

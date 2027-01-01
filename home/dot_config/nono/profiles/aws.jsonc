@@ -18,6 +18,7 @@
               ],
               "fs_read_file": [
                 "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.aws/configs/ai-agent.ini",
                 "/usr/bin/cat"
               ],
               "exec_paths": ["/usr/bin/cat"],

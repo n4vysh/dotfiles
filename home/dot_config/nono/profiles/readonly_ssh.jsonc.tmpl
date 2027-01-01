@@ -17,7 +17,7 @@
             "sandbox": {
               "use_credentials": ["gpg-ssh-agent"],
               "fs_read_file": [
-                "$HOME/.ssh/opencode.config",
+                "$HOME/.ssh/ai_agent.conf",
                 "$HOME/.ssh/id_ed25519.pub",
                 "$HOME/.ssh/known_hosts"
               ],
@@ -26,7 +26,7 @@
               },
               "argv_prepend": [
                 "-F",
-                {{ joinPath .chezmoi.homeDir ".ssh/opencode.config" | toJson }}
+                {{ joinPath .chezmoi.homeDir ".ssh/ai_agent.conf" | toJson }}
               ],
               "network": {
                 "allow_all": true

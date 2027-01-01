@@ -1,7 +1,11 @@
 {
   "$schema": "../nono-profile.schema.json",
   "extends": "pass",
+  "environment": {
+    "set_vars": { "AWS_CONFIG_FILE": "$HOME/.aws/configs/ai-agent.ini" }
+  },
   "command_policies": {
+    "session_export_env": ["AWS_CONFIG_FILE"],
     "commands": {
       "granted": {
         "can_use": ["gpg", "pass"],
@@ -13,7 +17,8 @@
           "aws": {
             "sandbox": {
               "fs_read_file": [
-                "/etc/ca-certificates/extracted/tls-ca-bundle.pem"
+                "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.aws/configs/ai-agent.ini"
               ],
               "fs_write": [
                 "$XDG_CONFIG_HOME/granted",
@@ -42,7 +47,8 @@
           "mcp-proxy-for-aws": {
             "sandbox": {
               "fs_read_file": [
-                "/etc/ca-certificates/extracted/tls-ca-bundle.pem"
+                "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.aws/configs/ai-agent.ini"
               ],
               "fs_write": [
                 "$XDG_CONFIG_HOME/granted",

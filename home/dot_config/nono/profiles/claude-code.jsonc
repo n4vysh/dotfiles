@@ -1,0 +1,7 @@
+{
+  "$schema": "../nono-profile.schema.json",
+  "extends": ["nolabs-ai/claude", "ai-agent"],
+  "filesystem": {
+    "read_file": ["$XDG_CONFIG_HOME/claude-powerline/config.json"]
+  }
+}

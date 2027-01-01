@@ -1,0 +1,43 @@
+{
+  "$schema": "../nono-profile.schema.json",
+  "extends": [
+    "workdir",
+    "workspaces",
+    "trash",
+    "zsh",
+    "nvim",
+    "chezmoi",
+    "ssh",
+    // "wsl",
+    // AI
+    "rtk",
+    "nono",
+    // version manager
+    "mise",
+    // runtime
+    "go",
+    "wasmer",
+    // formatter & linter
+    "rumdl",
+    "sqlfluff",
+    "stylua",
+    "yamlfmt",
+    "yamllint",
+    // VCS
+    "git",
+    "gh",
+    // OpenPGP
+    "gpg",
+    "gopass",
+    // DevOps
+    "aws",
+    "kubectl",
+    "gcx",
+    // MCP servers
+    "terraform-mcp-server",
+    "github-mcp-server",
+    "aws-mcp-server",
+    "kubernetes-mcp-server",
+    "grafana-mcp-server"
+  ]
+}

@@ -38,7 +38,8 @@
               "fs_read_file": [
                 "/usr/bin/mise",
                 "/etc/mime.types", // for fastmcp
-                "/etc/ca-certificates/extracted/tls-ca-bundle.pem"
+                "/etc/ca-certificates/extracted/tls-ca-bundle.pem",
+                "$HOME/.aws/configs/ai-agent.ini"
               ],
               "environment": {
                 "allow_vars": [
