@@ -256,14 +256,14 @@ uv = { path = "locks/checkov/3.3.30~87ba7654", digest = "sha256:1907100d08e2dd1c
 python = "3.14.11"
 
 [[tools.claude-code]]
-version = "2.1.308"
+version = "2.1.358"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.308"]
+specifiers = ["2.1.358"]
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:6a699c7205d3c5f99e03a21d6b0511366f41c9a7284547b6e0785504ebdb261a"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.308/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/664635981"
+checksum = "sha256:cbf003942505c24e9974011e5b06e8228db7fda790ec46d0853a9ddddd59a476"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931990168"
 
 [[tools.claude-powerline]]
 version = "1.30.1"
