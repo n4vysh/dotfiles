@@ -1,4 +1,4 @@
-Include ~/.ssh/config.local
+Include ~/.ssh/local.conf
 
 # ssh over the https port
 Host github.com
