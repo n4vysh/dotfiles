@@ -6,6 +6,7 @@ k9s:
     enableMouse: true
     splashless: true
     defaultsToFullScreen: true
+    noIcons: false
   logger:
     textWrap: true
   skipLatestRevCheck: true
