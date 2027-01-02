@@ -25,39 +25,39 @@ BATS_LIB_PATH = "{{config_root}}/test/helper"
 zizmor = 'GH_TOKEN="$(gh auth token)" zizmor'
 
 [tools]
-chezmoi = "2.72.2"
+chezmoi = "2.75.1"
 
 # General
-editorconfig-checker = "4.0.1"
-typos = "1.50.1"
-ls-lint = "2.3.1"
+editorconfig-checker = "4.1.0"
+typos = "1.54.1"
+ls-lint = "2.3.2"
 "pypi:pre-commit-hooks" = "6.0.0"
 
 # Markdown
-rumdl = "0.2.73"
-lychee = "0.24.2"
+rumdl = "v0.5.0"
+lychee = "0.25.0"
 
 # JSON
-prettier = "3.9.6"
+prettier = "3.10.3"
 
 # YAML
 yamlfmt = "0.21.0"
 yamllint = "1.38.0"
 
 # TOML
-tombi = "1.12.2"
+tombi = "1.12.12"
 
 # Shell scripts
-shfmt = "3.14.1"
+shfmt = "3.15.0"
 shellharden = "4.3.2"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 
 # Lua
-stylua = "2.5.2"
-"aqua:Kampfkarren/selene" = "0.31.0"
+stylua = "2.7.0"
+"aqua:Kampfkarren/selene" = "0.33.0"
 
 # Git
-lefthook = "2.1.12"
+lefthook = "2.3.3"
 "npm:@commitlint/cli" = "21.3.0"
 
 # Testing framework
@@ -65,15 +65,15 @@ bats = "1.14.0"
 
 # CI/CD
 actionlint = "1.7.12"
-zizmor = "1.29.0"
+zizmor = "1.34.0"
 
 # Documentation
-"pypi:zensical" = "0.0.57"
-vale = "3.28.1"
+"pypi:zensical" = "0.1.8"
+vale = "3.34.0"
 
 # Security
 gitleaks = "8.30.1"
-"npm:renovate" = { version = "44.83.0", allow_builds = [
+"npm:renovate" = { version = "44.264.1", allow_builds = [
   "re2",
 ], trust_policy_excludes = [
   "@yarnpkg/libzip@3.2.2",
@@ -83,13 +83,13 @@ gitleaks = "8.30.1"
 ## node
 ##   used by:
 ##     - renovate
-node = "26.15.0"
+node = "26.15.1"
 ## python + uv
 ##   used by:
 ##     - mise pypi backend
 ##     - yamllint
-python = "3.13.17"
-uv = "0.13.5"
+python = "3.15.3"
+uv = "0.14.0"
 
 [tasks.bootstrap]
 description = "Install git hooks and sync Vale packages"
