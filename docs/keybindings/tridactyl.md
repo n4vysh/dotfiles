@@ -1,4 +1,5 @@
 ---
+icon: lucide/globe
 tags:
     - Keybindings
     - Tridactyl

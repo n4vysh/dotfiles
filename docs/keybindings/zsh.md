@@ -1,4 +1,5 @@
 ---
+icon: lucide/terminal
 tags:
     - Keybindings
     - Zsh

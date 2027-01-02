@@ -1,4 +1,5 @@
 ---
+icon: lucide/bot
 tags:
     - Keybindings
     - OpenCode

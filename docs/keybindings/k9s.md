@@ -1,4 +1,5 @@
 ---
+icon: lucide/boxes
 tags:
     - Keybindings
     - K9s

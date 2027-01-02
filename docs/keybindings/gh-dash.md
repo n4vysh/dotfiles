@@ -1,4 +1,5 @@
 ---
+icon: lucide/git-pull-request
 tags:
     - Keybindings
     - gh-dash

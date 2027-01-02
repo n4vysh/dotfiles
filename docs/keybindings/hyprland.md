@@ -1,4 +1,5 @@
 ---
+icon: lucide/layout-grid
 tags:
     - Keybindings
     - Hyprland

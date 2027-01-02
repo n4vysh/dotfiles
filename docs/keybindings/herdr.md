@@ -1,4 +1,5 @@
 ---
+icon: lucide/panels-right-bottom
 tags:
     - Keybindings
     - Herdr
