@@ -39,7 +39,7 @@ git:
   # https://github.com/dandavison/delta/issues/141
   branchLogs:
     - customLogCommand: |
-        "git log --abbrev-commit --pretty=medium {{branchName}} --"
+        git log --abbrev-commit --pretty=medium {{branchName}} --
     - {}
   overrideGpg: true
   allBranchesLogs:
